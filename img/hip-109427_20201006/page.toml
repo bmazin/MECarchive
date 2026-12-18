@@ -1,0 +1,126 @@
+target = "HIP 109427"
+night = "20201006"
+status = "reduced"
+verdict = ""
+summary = "The first standard reduction: the reference config with the automatic data fixes applied, which set the beammap the readout loaded and so drop the resonators it could not place, with drizzle and binned and binfree SSD in the 900 to 1400 nm band. The known companion HIP 109427 B (246 ± 10 mas at PA 68.0 ± 2.3°, Steiger et al. 2021) is clearest in the binfree Ir map; its PA does not test the orientation, which was fitted to it on this night. No blind companion search has been run."
+run = "reduce/20201006/v1, the first standard run, made by mecana/run.py (config.toml, fixes.toml, and commits.txt there)"
+commit = "bolide 63924d6, binney 74c84ba"
+thumbnail = "drizzle.png"
+
+[[figures]]
+slot = "drizzle"
+file = "drizzle.png"
+caption = "Hip109427_drizzle.fits, SCI, photon/s. Centered on the star at x = 138, y = 106 (0 based), found by tiles.find_star."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "ssd_ic"
+file = "ssd_ic.png"
+caption = "Hip109427_ssd.fits, IC, binned, photon/s. Centered on the star at x = 138, y = 106 (0 based), found by tiles.find_star."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "ssd_is"
+file = "ssd_is.png"
+caption = "Hip109427_ssd.fits, IS, binned, photon/s. Centered on the star at x = 138, y = 106 (0 based), found by tiles.find_star."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "ssd_ir"
+file = "ssd_ir.png"
+caption = "Hip109427_ssd_binfree.fits, IR, binfree, photon/s. Centered on the star at x = 138, y = 106 (0 based), found by tiles.find_star."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "movie"
+file = "drizzle_movie.mp4"
+caption = "Hip109427_drizzlemovie.mp4, as bolide renders it, with axes and colorbar."
+
+[[checks]]
+name = "Pixels with a wavecal solution"
+value = "7379 of 20440 (36.1%)"
+note = "wavecal1.npz, key flags: pixels without wavecal.bad (bit 4). run.err reports the same count."
+
+[[checks]]
+name = "Median energy resolving power"
+value = "4.83, 4.28, 3.73, 3.55, 3.47 at 850, 950, 1100, 1250, 1375 nm"
+note = "wavecal1.npz, key resolving_powers_energy, median over pixels without wavecal.bad. wavecal1_summary.pdf shows the same medians."
+
+[[checks]]
+name = "Dead pixels"
+value = "8868 of 20440 (43.4%)"
+note = "pixcal1.npz, key flags: pixcal.dead (bit 3), no counts in any laser chunk."
+
+[[checks]]
+name = "Hot and cold pixels in the laser data"
+value = "41 hot, 138 cold"
+note = "pixcal1.npz, keys hot_mask and cold_mask."
+
+[[checks]]
+name = "Hot pixels in the dark"
+value = "262 (above 128.3 counts/s)"
+note = "darkhot1.npz, keys hot_mask and threshold_cps."
+
+[[checks]]
+name = "Pixels with a flat weight"
+value = "5632 of 20440 (27.6%)"
+note = "flatcal1.npz, key flags: pixels without flatcal.bad (bit 16)."
+
+[[checks]]
+name = "Pixels free of bolide's problem flags"
+value = "5968 of 20440 (29.2%)"
+note = "flags of beammap.npz, wavecal1.npz, pixcal1.npz, and darkhot1.npz combined, tested against PROBLEM_FLAGS in bolide/flags.py (noDacTone, hot, cold, dead, the wavecal failures, darkhot.hot)."
+
+[[checks]]
+name = "Plate scale of the products"
+value = "10.40 mas per pixel"
+note = "Hip109427_drizzle.fits, SCI header, celestial WCS pixel scale."
+
+[[checks]]
+name = "HIP 109427 B position, binfree SSD Ir"
+value = "255.7 mas at PA 68.00° (CONEX star); 234.4 mas at PA 66.78° (spot centre)"
+note = "v1/measure_b.json: a Gaussian fitted to the high-passed Hip109427_ssd_binfree.fits IR, seeded at the published position; the peak found without the seed is at (117, 115). Separation and PA from the star the CONEX model places, and from the satellite spot centre. The two origins differ by 22 mas, more than the published uncertainty, and neither is preferred. The PA does not test the orientation: bolide's -39.40 deg was fitted to put B at 68.0 deg on this night."
+
+[[checks]]
+name = "HIP 109427 B position, drizzle"
+value = "259.4 mas at PA 68.00° (CONEX star); 238.1 mas at PA 66.81° (spot centre)"
+note = "v1/measure_b.json, as above on Hip109427_drizzle.fits SCI. Published: 246 ± 10 mas at PA 68.0 ± 2.3° (Steiger et al. 2021)."
+
+[[checks]]
+name = "HIP 109427 B t statistic, binfree SSD Ir"
+value = "7.4 as written; 18.9, 21.0, 19.2, 15.3, 12.1 after high passes of sigma 1, 1.5, 2, 3, 5 FWHM"
+note = "v1/measure_b.json: Mawet et al. (2014) t statistic of B's aperture against the 54 other non-overlapping FWHM apertures of its ring. Neighboring apertures correlate (0.88 as written, 0.17 after the 2 FWHM high pass), so these are not Gaussian significances."
+
+[[checks]]
+name = "Pixels from resonators the beammap flags 4 or 5"
+value = "0 used here; in the reference run 770 of 6756 (11.4%) of the pixels, 4.51% of the image counts, and 337 of 721 testable (46.7%) shown on the wrong pixel"
+note = "stitched_map_final20200707.bmap, the map the readout loaded (dashboard log), flags these resonators xFailed (4) or double (5). This run sets it as [pipeline] beammap, so bolide drops them; the reference run set none and used them. The dither test (reduce/20201006/beammaps/dither_position_test.json) compares each pixel's light curve over the 35 dwells with templates from reserved flag 0 pixels, choosing on 18 dwells and judging on 17; flag 0 controls fail it 23 times in 2991."
+
+[[checks]]
+name = "Automatic data fixes"
+value = "applied: mec-btt (beammap the readout loaded), mec-cz3 (local paths); not applicable: mec-qpu (laser data for the wavecal); unchanged: mec-u09 (dark matched to the detector state), mec-1bs (laser windows), mec-0sc (observations with no light), mec-9w4 (dither timing), mec-e80 (SSD dead time and flat weight clip)"
+note = "reduce/20201006/v1/fixes.toml, written by mecana/run.py: each fix names its bead, what it changed, and its source. The run's flags: state match unverified for 1 blocks: their floor rests on an anchor 1.6 to 1.6 h away (wavecal wavecal1)."
+
+[[links]]
+label = "Wavecal summary"
+file = "wavecal1_summary.pdf"
+
+[[links]]
+label = "Pixel masks (pixcal)"
+file = "pixcal1.pdf"
+
+[[links]]
+label = "Hot pixels in the dark (darkhot)"
+file = "darkhot1.pdf"
+
+[[links]]
+label = "Flat (flatcal)"
+file = "flatcal1.pdf"
+
+[[links]]
+label = "WCS summary"
+file = "wcscal1_summary.pdf"

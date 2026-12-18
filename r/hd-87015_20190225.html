@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HD 87015, 2019-02-25</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="reduction">
+<nav class="bar" aria-label="Pages"><a href="../index.html#hd-87015">All targets</a><span class="pn"><a href="hip-43297_20220119.html" rel="prev">Previous: HIP 43297, 2022-01-19</a><a href="hip-18547_20221006.html" rel="next">Next: HIP 18547, 2022-10-06</a></span></nav>
+<main>
+<header class="page-head">
+<h1>HD 87015</h1>
+<p class="when">Night of <time datetime="2019-02-25">2019-02-25</time> in Hawaii, 2019-02-26 UT.</p>
+</header>
+<div class="lead">
+<figure class="mount lead-image diagram"><div class="window"><svg class="dither" viewBox="-0.85 -0.85 1.7 1.7" role="img" aria-label="0 logged stage positions"><line class="g" x1="-0.5" y1="-0.85" x2="-0.5" y2="0.85"/><line class="g" x1="-0.85" y1="-0.5" x2="0.85" y2="-0.5"/><line class="g" x1="0" y1="-0.85" x2="0" y2="0.85"/><line class="g" x1="-0.85" y1="0" x2="0.85" y2="0"/><line class="g" x1="0.5" y1="-0.85" x2="0.5" y2="0.85"/><line class="g" x1="-0.85" y1="0.5" x2="0.85" y2="0.5"/></svg></div><figcaption>The log gives no stage positions for this night.</figcaption></figure>
+<div class="side">
+<p class="status">Not reduced</p>
+<p class="summary">No reduction yet. The observing log for this night is below.</p>
+<dl class="facts"><dt>Science on disk</dt><dd>58 min of 58 min logged</dd><dt>Dithers and stares</dt><dd>6 with no mode logged</dd><dt>Band</dt><dd>y, broadband</dd><dt>Seeing</dt><dd>1 arcsec</dd><dt>Conditions</dt><dd>Mostly clear skies. Seeing about 1.2 arcsec in J at the start and 1 arcsec at HD87015. Windy (butterfly effect) and seeing really bad around 1551176566; a little better at 1551177811. Seeing terrible on W Hya, Pi Hya, and HD154445.</dd><dt>Observers</dt><dd>Olivier, Barnaby, Neelay, Steven, Julien</dd><dt>Program</dt><dd>Full night Engineering</dd><dt>Field rotation</dt><dd>115° within the recorded data, 128° from its first second to its last</dd></dl>
+<p class="others">Nights of HD 87015: <span aria-current="page">2019-02-25</span></p>
+</div>
+</div>
+
+<section class="readable"><h2>Observing log</h2>
+<div class="scroll"><table class="log"><thead><tr><th>Hawaii time</th><th>Mode</th><th>Filter</th><th>Band</th><th class="n">Length</th><th class="n">On disk</th><th>Flags</th><th>Notes</th></tr></thead><tbody><tr><td class="t">23:54:15</td><td>Science</td><td></td><td>y</td><td class="n">9 min</td><td class="n">9 min</td><td>poor ao</td><td class="note">Bright target. Starts when the AO188 loop was turned on; ends when the pickoff moved.</td></tr><tr><td class="t">00:03:46</td><td>Science</td><td></td><td>broadband</td><td class="n">2 min</td><td class="n">2 min</td><td>loop open</td><td class="note">SCExAO loop opened 1551175473 to shift the PSF in SCExAO, closed 1551175507.</td></tr><tr><td class="t">00:05:58</td><td>Science</td><td></td><td>y</td><td class="n">18 min</td><td class="n">18 min</td><td>poor ao; loop open</td><td class="note">Barnaby rotating the half wave plate. Pretty windy, butterfly effect. The AO loop looked crashed at 1551176566 and both loops were stopped at 1551176581; seeing really bad. Wheel closed at 1551176647 for the wavecal.</td></tr><tr><td class="t">00:43:31</td><td>Science</td><td></td><td>y</td><td class="n">44 s</td><td class="n">44 s</td><td></td><td class="note">Star back on array after the wavecal; seeing a little better. Ends when the CHARIS pickoff moved.</td></tr><tr><td class="t">00:44:25</td><td>Science</td><td></td><td>broadband</td><td class="n">6 min</td><td class="n">6 min</td><td>loop open</td><td class="note">SCExAO loop open (logged as 1551177812, written after 1551177865 and only 1 s after the star came back, so possibly mistyped), closed 1551178070, then a SCExAO loop gain scan.</td></tr><tr><td class="t">00:50:28</td><td>Science</td><td></td><td>y</td><td class="n">22 min</td><td class="n">22 min</td><td></td><td class="note">Predictive control on/off sequence from 1551178379 to 1551179455; each toggle is an event. Barnaby rotating the half wave plate. Ends when the vAPP went in at 1551179550; the wheel was closed at 1551179568 (&quot;can&#x27;t really get any data with the vapp&quot;).</td></tr></tbody></table></div>
+<h3>Problems logged that night</h3><ul class="problems"><li>HD34700 dither (1551167191) was not saved to the dither log (&quot;It&#x27;s done this before&quot;). A file HD34700_02252019.log exists in the night folder with 25 integer-second windows that look reconstructed afterwards; see the interval notes.</li><li>The dashboard was restarted to reload the current timestamp after Neelay restarted the PTP server, between AB Aurigae and MWC147 (no time given). The log does not say whether timestamps before the restart were wrong. The archive has no .bin files from 1551162610 to 1551162652, just before MWC147 was on the array, which may be the restart.</li><li>The filter wheel opening is not logged after it closed at 1551160175, 1551176647, and 1551179568, so the filter is unknown for most targets; only W Hya says 2.5OD.</li><li>Wavecal illumination &quot;Definitely not flat&quot;; moving the conex changes the pattern, and there seems to be vignetting.</li><li>The wavecal table sits after HD87015 in the text, but its times (1551177150 to 1551177737) fall in the HD87015 break marked &quot;(did wavecal)&quot;.</li></ul>
+</section>
+<section class="readable"><h2>Provenance</h2><dl class="facts prov"><dt>Manifest</dt><dd>None. A reduction is listed here once it writes targets/hd-87015/20190225/page.toml.</dd></dl></section>
+</main>
+<dialog id="zoom"><form method="dialog"><button>Close</button></form><img alt=""><p></p></dialog>
+<script src="../assets/app.js"></script>
+</body>
+</html>
