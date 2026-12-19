@@ -1,0 +1,120 @@
+target = "HIP 55507"
+night = "20220419"
+status = "recovered"
+verdict = "known companion B recovered"
+summary = "HIP 55507 B, the M7.5 companion of this K6 dwarf, is recovered in every dither that puts it on live pixels, at 742 ± 1 mas and PA 252.1 ± 0.1° from the satellite spots at bolide's 10.4 mas per pixel and -39.40°, against 762 ± 3 mas and 252.8 ± 0.3° predicted from Keck/NIRC2 (Xuan et al. 2024; Franson et al. 2023). So on this run MEC's north is -38.75 ± 0.35° and its plate scale 10.67 ± 0.06 mas per pixel. No blind companion search has been run."
+caveats = ["Only y band light reached MEC on this night (the satellite spots do not move with wavelength); the products' 900 to 1400 nm band holds y band light with the instrument's spread of wavelength labels, so the spectral cube is not a spectrum.", "The products use bolide's plate scale (10.4 mas per pixel) and orientation (-39.40°); this run's companions measure 10.67 ± 0.06 mas per pixel and -38.75 ± 0.35°, so separations here read 2.5% short and PAs 0.65° low.", "B sits 73 px from the star, so in the dwells that show B the star is at or beyond the array's edge; columns 14 to 55 deliver no light and columns 56 to 69 are weak on this night."]
+run = "reduce/20220419/p4, the standard run drafted from the archive by mecana/run.py (config.toml, fixes.toml, commits.txt, qa.json there)"
+commit = "bolide bafdaf9, binney 13a75dd"
+thumbnail = "drizzle.png"
+
+[[figures]]
+slot = "drizzle"
+file = "drizzle.png"
+caption = "g20220419-06_drizzle.fits, SCI. The second dither, widened to put B on the array: drizzle, photon/s. Centered on the star as the night's CONEX model places it, x = 78, y = 183 (0 based)."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "drizzle_first"
+file = "drizzle_05.png"
+caption = "g20220419-05_drizzle.fits, SCI. The first dither (the star and all four satellite spots on the array; B only where the last part of it put the star near the array's edge): drizzle, photon/s. Centered on the star as the night's CONEX model places it, x = 105, y = 179 (0 based)."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "ssd_ic"
+file = "ssd_ic.png"
+caption = "g20220419-07_ssd.fits, IC. Third dither: binned SSD IC, photon/s. Centered on the star as the night's CONEX model places it, x = 105, y = 184 (0 based)."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "ssd_is"
+file = "ssd_is.png"
+caption = "g20220419-07_ssd.fits, IS. Third dither: binned SSD IS, photon/s. Centered on the star as the night's CONEX model places it, x = 105, y = 184 (0 based)."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "ssd_ir"
+file = "ssd_ir.png"
+caption = "g20220419-07_ssd_binfree.fits, IR. Third dither: binfree SSD IR, photon/s. Centered on the star as the night's CONEX model places it, x = 105, y = 184 (0 based)."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "movie"
+file = "drizzle_movie.mp4"
+caption = "g20220419-06_drizzlemovie.mp4, as bolide renders it."
+
+[[checks]]
+name = "HIP 55507 B, dwell by dwell (detector frame)"
+value = "742.2 ± 1.1 mas at PA 252.14 ± 0.14° from the satellite spots (9 dwells); 743.9 ± 1.4 mas at PA 252.22 ± 0.16° from the night's CONEX model (10 dwells)"
+note = "notes/pilots/20220419_geometry/b_astrometry.py: a Gaussian fitted to B in each dwell where it falls on live pixels, the star from that dwell's satellite spots or from the CONEX model, then bolide's sky mapping at 10.4 mas per pixel and orientation -39.40°. Predicted 762 ± 3 mas at PA 252.8 ± 0.3° (target brief, from Keck/NIRC2 epochs bracketing the night)."
+
+[[checks]]
+name = "HIP 55507 B in the products (from the CONEX model star)"
+value = "05 drizzle SCI: 756 mas, PA 251.4°; 05 ssd_binfree IR: 757 mas, PA 251.5°; 06 drizzle SCI: 743 mas, PA 252.5°; 06 ssd_binfree IR: 743 mas, PA 252.7°; 07 drizzle SCI: 732 mas, PA 253.3°; 07 ssd_binfree IR: 733 mas, PA 253.2°"
+note = "p4/measure_b.json: a Gaussian fitted to the high-passed map near the predicted position; group by group, each group's star from its own dwells' CONEX positions."
+
+[[checks]]
+name = "HIP 55507 B t statistic, binfree SSD Ir (group 07)"
+value = "13.6 as written; 24.4, 19.3, 14.6 after high passes of sigma 1, 2, 5 FWHM"
+note = "p4/measure_b.json: Mawet et al. (2014) t statistic against the 73 apertures of B's ring that lie wholly on covered pixels; neighbouring apertures correlate, so these are not Gaussian significances."
+
+[[checks]]
+name = "Handedness"
+value = "reflection: B at PA 252.1° (predicted 252.8°); a rotation would put it at 311.1°"
+note = "The detector to sky mapping bolide uses for MEC is confirmed on this night, here and by GJ 538 B (HD 122742, same night)."
+
+[[checks]]
+name = "Orientation and plate scale implied by B"
+value = "orientation -38.74 ± 0.33° and plate scale 10.677 ± 0.045 mas per pixel (formal: dwell scatter and prediction); adopted with the spread between methods, -38.75 ± 0.35° and 10.67 ± 0.06 (bolide uses -39.40° and 10.4)"
+note = "From the spot origin, this run's own calibration (the instrument changes between runs). The satellite spots, at 15.5 lambda/D on a 7.92 m pupil, give 10.27 ± 0.25 mas per pixel (notes/pilots/20220419_geometry/spot_scale.out), limited by the y filter's effective wavelength."
+
+[[checks]]
+name = "Pixels with a wavecal solution"
+value = "6065 of 11177 delivering (54.3%); reference night 6378 of 9576"
+note = "wavecal1.npz flags against pixcal1.npz and the beammap (notes/pilots/20220419_qa/qa.py, qa.json). Feedline band 4 (columns 56 to 69) solves 22% of its pixels."
+
+[[checks]]
+name = "Median energy resolving power at the lasers"
+value = "5.06, 4.08, 3.51, 3.41, 3.32 at 850, 950, 1100, 1250, 1375 nm; reference night 5.24, 4.39, 3.70, 3.51, 3.40"
+note = "wavecal1.npz, resolving_powers_energy over solved pixels. On sky, y band light gives R about 3.0 (the satellite spots, notes/pilots/20220419_look/label_purity.out)."
+
+[[checks]]
+name = "Pixels the products use"
+value = "5634 (reference night 5795)"
+note = "free of bolide's PROBLEM_FLAGS over beammap, wavecal, and pixcal (no dark on this night, so no darkhot)."
+
+[[checks]]
+name = "Pixels with a flat weight"
+value = "4463 (reference night 5461); flat from the wavecal's line fits"
+note = "flat1.npz, pixels without flatcal.bad; this night has no closed wheel stretch, so the flat is the line-fit flat (no dark)."
+
+[[checks]]
+name = "Dither registration"
+value = "star positions fit the night's CONEX model to 0.71 and 0.64 px rms (x, y)"
+note = "notes/pilots/20220419_geometry/b_astrometry_p1.out, HIP 55507's satellite spots in 51 dwells."
+
+[[checks]]
+name = "Data fixes the run applied"
+value = "mec-8e2 (raw data binney can read), mec-9gn (observations, second by second), mec-7rg (target positions at the epoch), mec-by2 (dither logs and stare dwells), mec-1bs (laser sequences), mec-u09 (darks (optional)), mec-btt (beammap the readout loaded), mec-ehk (board clock corrections), mec-l66 (live boards and packet loss), mec-ga2 (WCS reference), mec-cz3 (paths and the Parquet cache), mec-ds8 (bolide attachmeta on the draft), outputs (standard products), mec-e80 (settings and links)"
+note = "reduce/20220419/p4/fixes.toml, written by mecana/run.py. The run's flags: 20220419-07: AO loop open for all or part, by the log; its seconds are kept (mec-7hf): 1650456267 AO loop opened for the last 3 seconds of the Hip 55507 dither; HD 122742: partial; SIMBAD unavailable: position (epoch J1991.25), proper motion, and parallax from Hipparcos 2007 (I/311), V and spectral type from I/239; no J, H, K, type, or references. Rerun when SIMBAD answers; 20220419-01_1: CONEX position known for 1 of 2 s; 20220419-05_1: CONEX position known for 1 of 2 s; laser sequence 3.9 to 5.3 h away; expect 2 to 6% rms per pixel drift (mec-q1l): 20220419-01_1, 20220419-01_2, 20220419-02_1, 20220419-02_2, 20220419-03_1, 20220419-03_2, 20220419-04_1, 20220419-04_2, 20220419-05_1, 20220419-05_2, 20220419-05_3, 20220419-05_4, 20220419-06_1, 20220419-06_2, 20220419-06_3, 20220419-07; no hot pixel mask from a dark (darkhot does not run); the wavecal still flags its own hot pixels; plate scale, orientation: the 2020-10-07 values; left out, outside their dither sequence and placed by no record: 20220419-01_1, 20220419-02_2, 20220419-03_1, 20220419-04_2, 20220419-05_1, 20220419-05_3 (36 s; setup before a sequence or the return after it); under half of the observation in settled dwells: 20220419-06_2 (2 of 21 s)."
+
+[[links]]
+label = "Wavecal summary"
+file = "wavecal1_summary.pdf"
+
+[[links]]
+label = "Pixel masks (pixcal)"
+file = "pixcal1.pdf"
+
+[[links]]
+label = "Flat (flatcal)"
+file = "flat1.pdf"
+
+[[links]]
+label = "WCS summary"
+file = "wcs_HIP_55507_summary.pdf"

@@ -1,0 +1,41 @@
+target = "HD 174638"
+night = "20180627"
+status = "reduced"
+verdict = "white light only; companion off the array"
+summary = "The HD 174638 dither behind the 270 mas Lyot mask, reduced in white light as 57 Cyg on 20180626: 10 dwells before the magnet ran out, registered on the stage model of the same run. The reported companion (0.54 arcsec, PA 176 deg, one detection in 2002) would lie beyond the array's edge in every dwell, so it is neither seen nor tested. No search has been run."
+caveats = [
+    "The image is in the detector frame (x right, y up), not north up, and has no scale bar: the plate scale and orientation of June 2018 are not settled.",
+    "The magnet ran out 382 s into the dither; dwells after that are on a warming array and are left out of this image.",
+    "No spectral information: the wavelength calibration of June 2018 fails (mec-9so).",
+]
+run = "reduce/20180627/p1, drafted by mecana/run.py (config.toml and fixes.toml there); the white light reduction is the scripts beside this page"
+commit = "bolide bafdaf9, binney 13a75dd"
+thumbnail = "white_light.png"
+links = [
+    { label = "Wavecal summary", file = "wavecal1_summary.pdf" },
+]
+
+[[figures]]
+slot = "drizzle"
+file = "white_light.png"
+caption = "White light stack of dwells 1 to 10 (white_light.py, stack_search.py): photons below each pixel's median closed-wheel phase, dark subtracted, divided by the night's laser flat, registered on the run's stage model plus this night's common shift. Detector frame, 101 px square, star at the centre."
+
+[[checks]]
+name = "Stage model of 20180626 on this night"
+value = "common shift (-0.07, -2.32) px; scatter 1.7 px (x), 1.0 px (y) over 8 dwells"
+note = "stack_search.out: occulter centres measured against the 20180626 row and column model (white_light.out)."
+
+[[checks]]
+name = "Hole edge of the 270 mas mask"
+value = "9.73 px"
+note = "stack_search.out, half-light radius of the azimuthal median profile; 57 Cyg on 20180626: 10.08 px (mask not logged)."
+
+[[checks]]
+name = "Companion position covered"
+value = "no (0 s of 261 s)"
+note = "stack_search.out: the predicted place, under 20180626's geometry at 13.5 or 10.4 mas/px, lies beyond the array's edge."
+
+[[checks]]
+name = "Readout map"
+value = "finalMap_20180622.txt: 0.30% of photons on untoned pixels"
+note = "map_check.out; the archive lists no map for this night."

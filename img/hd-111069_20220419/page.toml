@@ -1,0 +1,88 @@
+target = "HD 111069"
+night = "20220419"
+status = "reduced"
+verdict = "no candidate in the first look"
+summary = "HD 111069, a G5 star at 65 pc that accelerates between Hipparcos and Gaia (Brandt 2021), observed for 41 minutes behind the 113 mas occulter. The first look finds no convincing companion candidate: the compact residuals near the occulter match knots of the instrument's occulter ring, and the brightest residual farther out is an artifact at the edge of the field. No blind companion search and no contrast curve have been made."
+caveats = ["Only y band light reached MEC on this night; the spectral cube shows the instrument's spread of wavelength labels, not a spectrum.", "The products use bolide's plate scale (10.4 mas per pixel) and orientation (-39.40°); this run measures 10.67 ± 0.06 mas per pixel and -38.7 ± 0.3° from its two binaries.", "The field rotated 5.6°, too little for ADI inside about 1 arcsec."]
+run = "reduce/20220419/p4, the standard run drafted from the archive by mecana/run.py (config.toml, fixes.toml, commits.txt, qa.json there)"
+commit = "bolide bafdaf9, binney 13a75dd"
+thumbnail = "drizzle.png"
+
+[[figures]]
+slot = "drizzle"
+file = "drizzle.png"
+caption = "g20220419-01_drizzle.fits, SCI: first dither, drizzle, photon/s. Centered on the star as the night's CONEX model places it, x = 128, y = 154 (0 based)."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "ssd_ic"
+file = "ssd_ic.png"
+caption = "g20220419-01_ssd.fits, IC: binned SSD IC, photon/s. Centered on the star as the night's CONEX model places it, x = 128, y = 154 (0 based)."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "ssd_is"
+file = "ssd_is.png"
+caption = "g20220419-01_ssd.fits, IS: binned SSD IS, photon/s. Centered on the star as the night's CONEX model places it, x = 128, y = 154 (0 based)."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "ssd_ir"
+file = "ssd_ir.png"
+caption = "g20220419-01_ssd_binfree.fits, IR: binfree SSD IR, photon/s. Centered on the star as the night's CONEX model places it, x = 128, y = 154 (0 based)."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "movie"
+file = "drizzle_movie.mp4"
+caption = "g20220419-01_drizzlemovie.mp4, as bolide renders it."
+
+[[checks]]
+name = "First look"
+value = "no convincing companion candidate; the strongest compact residuals inside 0.7 arcsec are strongly consistent with instrumental ring structure or are artifacts"
+note = "p4: first_look.py on the drizzle and SSD maps of both dithers (high pass, satellite spots masked, Mawet t statistic). Knots at 120 mas, PA 27° and 145 mas, PA 353° (t 4 to 6 in both dithers) sit at the detector offsets of the brightest knots on HIP 55507's occulter ring an hour later at another parallactic angle (ring_knot_test.out), so they are most likely fixed to the instrument. A bright residual at 570 to 610 mas, PA 173 to 179° lies on the hot pixel row at the lower edge of the exposed field. The two dithers move the sky by only 0.5 px against the detector at these radii, so this rests on the comparison with HIP 55507. The rotation (5.6°) allows no ADI."
+
+[[checks]]
+name = "Star position"
+value = "star at CONEX (0, 0) = (97.39, 75.70) px from 42 satellite spot pairs (scatter 0.43 px), 1.2 px from HD 122742's"
+note = "notes/pilots/20220419_geometry/zero_point_hd111069_p3.out; in campaign/wcscal.toml, so the products rotate about the star."
+
+[[checks]]
+name = "Pixels with a wavecal solution"
+value = "6065 of 11177 delivering (54.3%)"
+note = "notes/pilots/20220419_qa/qa.py, qa.json (the night's one wavecal, shared by every target)."
+
+[[checks]]
+name = "Median energy resolving power at the lasers"
+value = "5.06, 4.08, 3.51, 3.41, 3.32 at 850, 950, 1100, 1250, 1375 nm"
+note = "wavecal1.npz over solved pixels; on sky, y band light gives R about 3.0 (notes/pilots/20220419_look/label_purity.out)."
+
+[[checks]]
+name = "Pixels the products use"
+value = "5634"
+note = "free of bolide's PROBLEM_FLAGS (no dark on this night)."
+
+[[checks]]
+name = "Data fixes the run applied"
+value = "mec-8e2 (raw data binney can read), mec-9gn (observations, second by second), mec-7rg (target positions at the epoch), mec-by2 (dither logs and stare dwells), mec-1bs (laser sequences), mec-u09 (darks (optional)), mec-btt (beammap the readout loaded), mec-ehk (board clock corrections), mec-l66 (live boards and packet loss), mec-ga2 (WCS reference), mec-cz3 (paths and the Parquet cache), mec-ds8 (bolide attachmeta on the draft), outputs (standard products), mec-e80 (settings and links)"
+note = "reduce/20220419/p4/fixes.toml, written by mecana/run.py. The run's flags: 20220419-07: AO loop open for all or part, by the log; its seconds are kept (mec-7hf): 1650456267 AO loop opened for the last 3 seconds of the Hip 55507 dither; HD 122742: partial; SIMBAD unavailable: position (epoch J1991.25), proper motion, and parallax from Hipparcos 2007 (I/311), V and spectral type from I/239; no J, H, K, type, or references. Rerun when SIMBAD answers; 20220419-01_1: CONEX position known for 1 of 2 s; 20220419-05_1: CONEX position known for 1 of 2 s; laser sequence 3.9 to 5.3 h away; expect 2 to 6% rms per pixel drift (mec-q1l): 20220419-01_1, 20220419-01_2, 20220419-02_1, 20220419-02_2, 20220419-03_1, 20220419-03_2, 20220419-04_1, 20220419-04_2, 20220419-05_1, 20220419-05_2, 20220419-05_3, 20220419-05_4, 20220419-06_1, 20220419-06_2, 20220419-06_3, 20220419-07; no hot pixel mask from a dark (darkhot does not run); the wavecal still flags its own hot pixels; plate scale, orientation: the 2020-10-07 values; left out, outside their dither sequence and placed by no record: 20220419-01_1, 20220419-02_2, 20220419-03_1, 20220419-04_2, 20220419-05_1, 20220419-05_3 (36 s; setup before a sequence or the return after it); under half of the observation in settled dwells: 20220419-06_2 (2 of 21 s)."
+
+[[links]]
+label = "Wavecal summary"
+file = "wavecal1_summary.pdf"
+
+[[links]]
+label = "Pixel masks (pixcal)"
+file = "pixcal1.pdf"
+
+[[links]]
+label = "Flat (flatcal)"
+file = "flat1.pdf"
+
+[[links]]
+label = "WCS summary"
+file = "wcs_HD_111069_summary.pdf"

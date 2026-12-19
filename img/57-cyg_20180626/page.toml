@@ -1,0 +1,82 @@
+target = "57 Cyg"
+night = "20180626"
+status = "reduced"
+verdict = "white light only; geometry pilot of June 2018"
+summary = "The 57 Cyg dither behind the Lyot coronagraph, reduced in white light because the June 2018 laser data calibrate only 7% of the pixels. The 25 dwells are registered on the occulter centre measured in each, and stacked in the detector frame. A compact source sits 18.4 px from the star; the only known companion in the field is 57 Cyg B at 250 mas, so this night's plate scale and orientation are being calibrated on it and its position is not an independent test. No search has been run."
+caveats = [
+    "The images are in the detector frame (x right, y up), not north up, and have no scale bar: the plate scale and orientation of June 2018 are not settled.",
+    "bolide's products of this run use 393 pixels and derotate about the wrong point; they are not shown.",
+    "No spectral information: the wavelength calibration of this night fails (mec-9so).",
+]
+run = "reduce/20180626/p3, drafted by mecana/run.py (config.toml, fixes.toml, qa.json there); the white light reduction is the scripts beside this page"
+commit = "bolide bafdaf9, binney 13a75dd"
+thumbnail = "white_light.png"
+links = [
+    { label = "Wavecal summary", file = "wavecal1_summary.pdf" },
+    { label = "Pixel masks (pixcal)", file = "pixcal1.pdf" },
+    { label = "Hot pixels in the dark (darkhot)", file = "darkhot1.pdf" },
+    { label = "Flat (flatcal)", file = "flat1.pdf" },
+]
+
+[[figures]]
+slot = "drizzle"
+file = "white_light.png"
+caption = "White light stack of all 25 dwells (frames.py, stack.py): photons below each pixel's median closed-wheel phase, dark subtracted, divided by a laser flat, registered on each dwell's occulter centre. Detector frame, 101 px square, star at the centre."
+
+[[figures]]
+slot = "late_dwells"
+file = "white_light_late.png"
+caption = "The same for dwells 16 to 25, taken after predictive control was turned on: the halo is fainter and the compact source sharper. The star sat against a dead stripe, so the right half is unexposed."
+
+[[checks]]
+name = "Pixels with a wavecal solution"
+value = "711 of 10735 delivering (6.6%)"
+ok = false
+note = "wavecal1.npz (p3), finite calibration coefficients; the reference night solves 63%. notes/pilots/20180626/qa.py."
+
+[[checks]]
+name = "Median trigger edge"
+value = "1506 nm"
+ok = false
+note = "wavecal1.npz, trigger_edge_wavelength_nm over solved pixels; reference night 2356 nm. The red lines sit near the edge."
+
+[[checks]]
+name = "Median energy resolving power"
+value = "3.70, 3.51, 2.36, 2.18, 2.49 at 850 to 1375 nm"
+note = "wavecal1.npz, resolving_powers_energy over solved pixels; reference 5.20 to 3.39."
+
+[[checks]]
+name = "Pixels the bolide products use"
+value = "393"
+ok = false
+note = "No exclusion flag from wavecal, pixcal, darkhot, or flatcal (qa.py); reference night 5461 by the same count."
+
+[[checks]]
+name = "Pixels in the white light frames"
+value = "5534"
+note = "frames.out: pixels whose summed laser rate, less the dark, is above a quarter of the median."
+
+[[checks]]
+name = "Dither registration"
+value = "0.84 px rms in x, 0.74 px in y (dwells 1 to 15)"
+note = "grid_model.out: occulter centres against a row and column model of the stage; dwells 16 to 25 from the model."
+
+[[checks]]
+name = "Compact source position (detector)"
+value = "-18.45, -0.25 px from the star; 18.45 px"
+note = "measure_b.out, Gaussian fit in the 1 to 25 stack. Its radius does not change with pulse height (chromatic.out), unlike a satellite spot or speckle."
+
+[[checks]]
+name = "Compact source t statistic"
+value = "5.95 as written; 9.09, 7.89, 7.30 after high passes of 1, 2, 3 FWHM"
+note = "measure_b.out: Mawet et al. (2014) t of the source aperture against the exposed apertures of its ring (11 of 16); apertures correlate, so these are not Gaussian significances."
+
+[[checks]]
+name = "Dither moves against the log"
+value = "the light moves 1.5 s after the middle of each gap and is settled 1.8 s before the next dwell"
+note = "move_timing.out, four of the largest moves."
+
+[[checks]]
+name = "Seeing (MKWC DIMM, zenith, 500 nm)"
+value = "1.17 arcsec before 01:12 HST, 1.68 after"
+note = "notes/pilots/20180626/weather/seeing.out."
