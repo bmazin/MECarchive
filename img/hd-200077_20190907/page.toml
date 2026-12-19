@@ -1,0 +1,95 @@
+target = "HD 200077"
+night = "20190907"
+status = "reduced"
+verdict = ""
+summary = "The 4 x 4 dither of 60 s dwells at ND1.0, 900 to 1400 nm. The known companion COU 2431 Ab (2.2 arcsec) lies outside the field. The run fails its calibration gate (reduce/20190907/p2/qa.json): the epoch's wavecal solves 1,583 pixels, mostly below row 70 (mec-1j7), so the products use 1,422 of 9,483 delivering pixels."
+run = "reduce/20190907/p2, the standard run drafted from the archive by mecana/run.py (config.toml, fixes.toml, and commits.txt there)"
+commit = "bolide bafdaf9, binney 13a75dd"
+thumbnail = "drizzle.png"
+
+[[figures]]
+slot = "drizzle"
+file = "drizzle.png"
+caption = "g20190907-08_drizzle.fits, SCI, photon/s. Centered on the star at x = 89, y = 103 (0 based), where the WCS puts the star (this night's measured CONEX model)."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "ssd_ic"
+file = "ssd_ic.png"
+caption = "g20190907-08_ssd.fits, IC, binned, photon/s. Centered on the star at x = 89, y = 103 (0 based), where the WCS puts the star (this night's measured CONEX model)."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "ssd_is"
+file = "ssd_is.png"
+caption = "g20190907-08_ssd.fits, IS, binned, photon/s. Centered on the star at x = 89, y = 103 (0 based), where the WCS puts the star (this night's measured CONEX model)."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "ssd_ic_ir"
+file = "ssd_ic_ir.png"
+caption = "g20190907-08_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centered on the star at x = 89, y = 103 (0 based), where the WCS puts the star (this night's measured CONEX model)."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "movie"
+file = "drizzle_movie.mp4"
+caption = "g20190907-08_drizzlemovie.mp4, as bolide renders it."
+
+[[checks]]
+name = "Pixels with a wavecal solution"
+value = "1583 of 9483 delivering (17%)"
+ok = false
+note = "reduce/20190907/p2/qa.json (reduce/20190907/qa.py), from the run's calibration files: wavecal1.npz without wavecal.bad over pixels pixcal does not call dead. Proposed limits for this epoch: flag below 55%, fail below 25%."
+
+[[checks]]
+name = "Median energy resolving power"
+value = "3.28, 2.66, 2.34, 2.47, 2.32 at 850, 950, 1100, 1250, 1375 nm"
+note = "reduce/20190907/p2/qa.json (reduce/20190907/qa.py), from the run's calibration files: wavecal1.npz resolving_powers_energy."
+
+[[checks]]
+name = "Accepted line fits per laser, against the others' median"
+value = "0.81, 1.28, 1.22, 1.00, 0.79"
+ok = true
+note = "reduce/20190907/p2/fixes.toml [run] laser_gate; a laser under 0.6 is dropped (mec-1no)."
+
+[[checks]]
+name = "Pixels with a flat weight"
+value = "1022"
+note = "reduce/20190907/p2/qa.json (reduce/20190907/qa.py), from the run's calibration files: flat1.npz without flatcal.bad (flat from the line fits: no clean dark in the lasers' state)."
+
+[[checks]]
+name = "Dead, hot, and cold pixels in the lasers"
+value = "10957 dead, 40 hot, 27 cold"
+note = "reduce/20190907/p2/qa.json (reduce/20190907/qa.py), from the run's calibration files: pixcal1.npz. No dark in the lasers' state, so darkhot did not run."
+
+[[checks]]
+name = "Pixels the products use"
+value = "1422 (15% of delivering), per 14 column band [161, 0, 0, 0, 0, 168, 210, 306, 438, 139]"
+ok = false
+note = "reduce/20190907/p2/qa.json (reduce/20190907/qa.py), from the run's calibration files: free of bolide's PROBLEM_FLAGS with the readout's beammap. Columns 14 to 69 deliver nothing on this night."
+
+[[checks]]
+name = "Data fixes the run applied"
+value = "mec-8e2 (raw data binney can read), mec-9gn (observations, second by second), mec-7rg (target positions at the epoch), mec-by2 (dither logs and stare dwells), mec-1bs (laser sequences), mec-u09 (darks (optional)), mec-btt (beammap the readout loaded), mec-ehk (board clock corrections), mec-l66 (live boards and packet loss), mec-ga2 (WCS reference), mec-cz3 (paths and the Parquet cache), mec-ds8 (bolide attachmeta on the draft), outputs (standard products), mec-e80 (settings and links)"
+note = "reduce/20190907/p2/fixes.toml, written by mecana/run.py. Its flags: 20190907-20_1: logged ND2.5, machine ND0.5 (mec-9nv); 20190907-21_2: logged ND1.0, machine ND2.5 (mec-9nv); 20190907-02: CONEX position known for 67 of 148 s; 20190907-08_3: CONEX position known for 1 of 2 s; 20190907-09_3: CONEX position known for 90 of 116 s; 20190907-10_3: CONEX position known for 2 of 15 s; 20190907-11: CONEX position known for 34 of 581 s; 20190907-21_1: CONEX position known for 141 of 159 s; 20190907-21_2: dashboard and machine CONEX positions disagree for 3 s; dither with no dither log, dwells reconstructed from the photons (campaign/dwells_reconstructed.csv, mec-hwo): 20190907-22 (25 dwells); laser sequence across a readout change (load at 1567926930): off by about 8% rms per pixel; band integrated products only (notes/wavecal.md): 20190907-02, 20190907-03, 20190907-04, 20190907-05; laser sequence across a readout change (load at 1567939363): off by about 8% rms per pixel; band integrated products only (notes/wavecal.md): 20190907-20_1, 20190907-20_2, 20190907-21_1, 20190907-21_2, 20190907-22; laser sequence 2.0 to 2.5 h away; expect 2 to 6% rms per pixel drift (mec-q1l): 20190907-02, 20190907-03, 20190907-20_1, 20190907-20_2, 20190907-21_1, 20190907-21_2, 20190907-22; no hot pixel mask from a dark (darkhot does not run); the wavecal still flags its own hot pixels; packet loss of 10% or more (mec-8t4): 20190907-02 (12%), 20190907-03 (10%), 20190907-04 (15%), 20190907-05 (10%), 20190907-06 (13%), 20190907-07_1 (12%), 20190907-07_2 (14%), 20190907-07_3 (12%), 20190907-08_1 (12%), 20190907-08_2 (15%), 20190907-08_3 (10%), 20190907-09_1 (11%), 20190907-09_2 (11%), 20190907-09_3 (11%), 20190907-10_2 (13%), 20190907-11 (14%), 20190907-12 (11%), 20190907-20_2 (11%), 20190907-21_2 (13%), 20190907-22 (21%); plate scale and orientation are the 2020-10-07 values; left out, outside their dither sequence and placed by no record: 20190907-07_1, 20190907-08_1, 20190907-08_3, 20190907-09_1, 20190907-10_1, 20190907-10_3 (27 s; setup before a sequence or the return after it); under half of the observation in settled dwells: 20190907-02 (67 of 148 s), 20190907-09_2 (5 of 16 s), 20190907-10_2 (73 of 178 s), 20190907-11 (34 of 581 s)."
+
+[[links]]
+label = "Wavecal summary"
+file = "wavecal1_summary.pdf"
+
+[[links]]
+label = "Pixel masks (pixcal)"
+file = "pixcal1.pdf"
+
+[[links]]
+label = "Flat (flatcal)"
+file = "flat1.pdf"
+
+[[links]]
+label = "WCS summary"
+file = "wcs_summary.pdf"
