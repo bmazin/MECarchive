@@ -1,0 +1,122 @@
+target = "HIP 105966"
+night = "20210713"
+status = "reduced"
+verdict = ""
+summary = "One dither of 57 dwells, 855 s, with 25 deg of field rotation. MEC received only the y band (the CHARIS pickoff was a 1.12 um long pass). The companion reported from 2015 speckle imaging is not seen at its predicted bound or background position, nor anywhere from 0.1 to 0.78 arcsec: classical ADI, with injected sources as the measure, puts 5 sigma limits of 0.23 to 0.25 of a satellite spot's flux at those positions."
+caveats = ["Only the y band reached MEC; spectral bins past 1.12 um hold y light.", "Plate scale and north are the 2020 values; this run's are under study."]
+run = "reduce/20210713/p4, a run of the layer drafted from the archive by mecana/run.py (config.toml, fixes.toml, qa.json, and commits.txt there)"
+commit = "bolide bafdaf9, binney 13a75dd"
+thumbnail = "drizzle.png"
+
+[[figures]]
+slot = "drizzle"
+file = "drizzle.png"
+caption = "g20210713-06_drizzle.fits, SCI, photon/s. Centred on the star at x = 93, y = 132 (0 based), where the run's WCS places the target; on this night the CONEX model was fitted to the satellite spots."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "ssd_ic"
+file = "ssd_ic.png"
+caption = "g20210713-06_ssd.fits, IC, binned, photon/s. Centred on the star at x = 93, y = 132 (0 based), where the run's WCS places the target; on this night the CONEX model was fitted to the satellite spots."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "ssd_is"
+file = "ssd_is.png"
+caption = "g20210713-06_ssd.fits, IS, binned, photon/s. Centred on the star at x = 93, y = 132 (0 based), where the run's WCS places the target; on this night the CONEX model was fitted to the satellite spots."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "ssd_icir"
+file = "ssd_icir.png"
+caption = "g20210713-06_ssd_binfree.fits, IC + IR (the rate less IS), binfree, photon/s. Centred on the star at x = 93, y = 132 (0 based), where the run's WCS places the target. Ir alone is not shown: the fit does not constrain the split of Ic and Ir (mec-f8k)."
+field_mas = 2007.2
+north_up = true
+
+[[checks]]
+name = "Limits at the 2015 companion's predicted positions"
+value = "bound 376 mas PA 82.5: < 0.234 spot; bound, flipped: < 0.253; background 132 mas PA 129: < 0.254"
+note = "reduce/20210713/geometry/hip105966_limit_p2.out: 5 sigma over the ring's aperture scatter, throughput 0.36 to 0.68 by injection. As a contrast: 1.3e-3 to 5.7e-3 of the star, depending on the satellite spots' unmeasured brightness."
+
+[[checks]]
+name = "Brightest point in the field"
+value = "0.117 spot at 38 px (3.5 ring sd)"
+note = "reduce/20210713/geometry/hip105966_limit_p2.out, scan from 10 to 75 px."
+
+[[checks]]
+name = "Band reaching MEC"
+value = "y only (0.95 to 1.12 um)"
+note = "fixes.toml of the run: CHARIS pickoff record."
+
+[[checks]]
+name = "Pixels the wavecal solved, of those delivering light"
+value = "0.624 (reference night 0.666)"
+ok = true
+note = "reduce/20210713/p4/qa.json, checks.wavecal_solved_frac: mec-1no notes: fraction of delivering pixels solved. Limits (flag, fail): 0.55, 0.25, below."
+
+[[checks]]
+name = "Worst laser line's residual at the fitted centres (robust sd, %)"
+value = "0.626 (reference night 0.584)"
+ok = true
+note = "reduce/20210713/p4/qa.json, checks.worst_line_fit_residual_pct: pilot 20210713: reference 0.58; this is the residual at the fitted line centres, a lower bound on mec-1no's photon peak closure (limits 1.5, 2.5), which needs the wavecal branch's closure code. Limits (flag, fail): 1.0, 2.0, above."
+
+[[checks]]
+name = "Worst laser line's median bias at the fitted centres (%)"
+value = "0.313 (reference night 0.431)"
+ok = true
+note = "reduce/20210713/p4/qa.json, checks.worst_line_fit_bias_pct: pilot 20210713 (after review): the median offset of a line's fitted centre through the pixel's calibration; a common bias with no scatter would pass the residual check. Limits (flag, fail): 0.5, 1.0, above."
+
+[[checks]]
+name = "Fewest accepted line fits at one laser, against the others' median"
+value = "0.917 (reference night 0.905)"
+ok = true
+note = "reduce/20210713/p4/qa.json, checks.laser_accepted_ratio_min: fail from run.py's laser gate (0.6); flag at 0.8 (pilot 20210713). Limits (flag, fail): 0.8, 0.6, below."
+
+[[checks]]
+name = "Median trigger edge (nm)"
+value = "2551 (reference night 2345)"
+ok = true
+note = "reduce/20210713/p4/qa.json, checks.median_trigger_edge_nm: flag from mec-1no notes; fail where the edge reaches the band (1400 nm) within 100 nm (pilot 20210713). Limits (flag, fail): 1800.0, 1500.0, below."
+
+[[checks]]
+name = "Median energy resolving power at 1100 nm"
+value = "3.481 (reference night 3.703)"
+ok = true
+note = "reduce/20210713/p4/qa.json, checks.median_r_1100: pilot 20210713: reference 3.70, epoch D 3.4 to 3.5, January 2022 about 3. Limits (flag, fail): 3.0, 2.5, below."
+
+[[checks]]
+name = "Pixels the products use, of those delivering light"
+value = "0.558 (reference night 0.605)"
+ok = true
+note = "reduce/20210713/p4/qa.json, checks.used_frac_of_delivering: pilot 20210713: reference 0.60. Limits (flag, fail): 0.45, 0.25, below."
+
+[[checks]]
+name = "Solved pixels with a flat weight"
+value = "0.825 (reference night 0.856)"
+ok = true
+note = "reduce/20210713/p4/qa.json, checks.flat_frac_of_solved: pilot 20210713: reference 0.75. Limits (flag, fail): 0.6, 0.4, below."
+
+[[checks]]
+name = "Hot pixels in the dark, of those delivering light"
+value = "0.030 (reference night 0.026)"
+ok = true
+note = "reduce/20210713/p4/qa.json, checks.darkhot_hot_frac: pilot 20210713: reference 0.026 of delivering pixels. Limits (flag, fail): 0.04, 0.08, above."
+
+[[checks]]
+name = "Solved pixels left out for a low trigger edge"
+value = "0.024 (reference night 0.025)"
+ok = true
+note = "reduce/20210713/p4/qa.json, checks.low_edge_frac: pilot 20210713: reference 0.026 of solved pixels. Limits (flag, fail): 0.05, 0.15, above."
+
+[[checks]]
+name = "Pixels the products use"
+value = "5252 of 9407 delivering light (reference night 5795)"
+note = "reduce/20210713/p4/qa.json, metrics.pixels_used: free of bolide's problem flags over beammap, wavecal, pixcal, and darkhot."
+
+[[checks]]
+name = "Data fixes the run applied"
+value = "mec-8e2 (raw data binney can read), mec-9gn (observations, second by second), mec-7rg (target positions at the epoch), mec-by2 (dither logs and stare dwells), mec-1bs (laser sequences), mec-u09 (darks (optional)), mec-btt (beammap the readout loaded), mec-ehk (board clock corrections), mec-l66 (live boards and packet loss), mec-ga2 (WCS reference), mec-cz3 (paths and the Parquet cache), mec-ds8 (bolide attachmeta on the draft), outputs (standard products), mec-arv (light reaching MEC (CHARIS pickoff)), mec-e80 (settings and links)"
+note = "reduce/20210713/p4/fixes.toml, written by mecana/run.py. Its flags for this target: laser sequence 2.0 to 3.0 h away; expect 2 to 6% rms per pixel drift (mec-q1l): 20210713-06, 20210713-07_1, 20210713-07_2; plate scale, orientation are the 2020-10-07 values; dither log clock off against the photons: 11 sequences moved by +2.84 to +3.15 s and their dwells shrunk 0.0 to 0.4 s at each end (mec-82c); CHARIS pickoff a 1.12 um long pass: MEC saw only light short of 1.12 um (mec-arv): 20210713-06, 20210713-11, 20210713-13, 20210713-14; bolide: Unreadable Parquet file 33618418938-33618420938-7764.parquet, reconverting it: parquet: File out of specification: A parquet file must contain a header and footer with at least 12 bytes; bolide: Removed 1 Parquet files near the configured times whose photons differ from what this config gives (converted with another clock_corrections or readout_beammap, or left unfinished); they are reconverted when a config asks for their times. Provenance does not hash photon data: rerun wavecal and every later step with --force.."
