@@ -125,6 +125,7 @@ footer { padding: 1.5rem var(--edge) 3rem; color: var(--graphite); font-size: va
 .side .status { font: 650 var(--s1)/1.3 var(--sans); margin-bottom: 0.5rem; }
 .is-candidate .side .status { color: var(--grease-text); }
 .side .summary { font-size: var(--s1); line-height: 1.5; max-width: 34em; }
+.side .caveat { border-left: 3px solid currentColor; padding-left: 0.6em; }
 .side .others { margin-top: 1.25rem; font-family: var(--sans); color: var(--graphite); }
 .side .others a, .side .others span { color: var(--ink); white-space: nowrap; }
 .side .others span[aria-current] { font-weight: 650; }
