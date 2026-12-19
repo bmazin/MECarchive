@@ -25,14 +25,14 @@ if (list) {
     for (const r of rows) {
       const st = r.dataset.status;
       const ok = (!term || r.dataset.search.includes(term)) &&
-        (show === "all" || show === st || (show === "reduced" && st === "candidate"));
+        (show === "all" || show === st || (show === "reduced" && (st === "vetted" || st === "failed")));
       r.hidden = !ok;
       n += ok;
       list.insertBefore(r, empty);
     }
     empty.hidden = n > 0;
     empty.textContent = term ? "No target matches this search. Clear it or choose another filter."
-      : show === "candidate" ? "No candidates yet. A reduction marks one with status = \"candidate\" in its page.toml."
+      : show === "vetted" ? "No vetted result yet. A page shows one with status = \"vetted\" and its vetting.toml."
       : "No target in this group yet.";
     count.textContent = n === rows.length ? `${n} targets.` : `${n} of ${rows.length} targets shown.`;
   }

@@ -179,6 +179,8 @@ td.note { font-family: var(--serif); font-size: 0.86rem; min-width: 18rem; max-w
 .log td:nth-child(2), .log td:nth-child(3), .log td:nth-child(4) { white-space: nowrap; }
 .checks td.v { white-space: nowrap; }
 td.fail { color: var(--grease-text); font-weight: 650; }
+td.flag { color: var(--grease-text); font-style: italic; }
+td.na { opacity: 0.6; }
 
 dialog { max-width: min(96vw, 1100px); max-height: 96vh; padding: 0; border: 0; background: var(--emulsion); color: var(--mount); }
 dialog::backdrop { background: rgba(21, 24, 28, 0.86); }
