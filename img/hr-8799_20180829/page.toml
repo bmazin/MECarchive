@@ -28,224 +28,224 @@ links = [
 [[figures]]
 slot = "20180829-06_drizzle"
 file = "20180829-06_drizzle.png"
-caption = "g20180829-06_drizzle.fits, SCI, photon/s. Centred on the star at x = 107.4, y = 96.1 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (no opposite pair of spots stands out); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-06_drizzle.fits, SCI, photon/s. Centred at x = 107.4, y = 96.1 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-06_ssd_ic"
 file = "20180829-06_ssd_ic.png"
-caption = "g20180829-06_ssd.fits, IC, binned, photon/s. Centred on the star at x = 107.4, y = 96.1 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (no opposite pair of spots stands out); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-06_ssd.fits, IC, binned, photon/s. Centred at x = 107.4, y = 96.1 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-06_ssd_is"
 file = "20180829-06_ssd_is.png"
-caption = "g20180829-06_ssd.fits, IS, binned, photon/s. Centred on the star at x = 107.4, y = 96.1 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (no opposite pair of spots stands out); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-06_ssd.fits, IS, binned, photon/s. Centred at x = 107.4, y = 96.1 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-06_ssd_ic_ir"
 file = "20180829-06_ssd_ic_ir.png"
-caption = "g20180829-06_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred on the star at x = 107.4, y = 96.1 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (no opposite pair of spots stands out); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-06_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred at x = 107.4, y = 96.1 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-07_drizzle"
 file = "20180829-07_drizzle.png"
-caption = "g20180829-07_drizzle.fits, SCI, photon/s. Centred on the star at x = 103.7, y = 95.9 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-07_drizzle.fits, SCI, photon/s. Centred at x = 103.7, y = 95.9 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-07_ssd_ic"
 file = "20180829-07_ssd_ic.png"
-caption = "g20180829-07_ssd.fits, IC, binned, photon/s. Centred on the star at x = 103.7, y = 95.9 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-07_ssd.fits, IC, binned, photon/s. Centred at x = 103.7, y = 95.9 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-07_ssd_is"
 file = "20180829-07_ssd_is.png"
-caption = "g20180829-07_ssd.fits, IS, binned, photon/s. Centred on the star at x = 103.7, y = 95.9 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-07_ssd.fits, IS, binned, photon/s. Centred at x = 103.7, y = 95.9 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-07_ssd_ic_ir"
 file = "20180829-07_ssd_ic_ir.png"
-caption = "g20180829-07_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred on the star at x = 103.7, y = 95.9 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-07_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred at x = 103.7, y = 95.9 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-08_drizzle"
 file = "20180829-08_drizzle.png"
-caption = "g20180829-08_drizzle.fits, SCI, photon/s. Centred on the star at x = 103.7, y = 95.9 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (no opposite pair of spots stands out); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-08_drizzle.fits, SCI, photon/s. Centred at x = 103.7, y = 95.9 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-08_ssd_ic"
 file = "20180829-08_ssd_ic.png"
-caption = "g20180829-08_ssd.fits, IC, binned, photon/s. Centred on the star at x = 103.7, y = 95.9 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (no opposite pair of spots stands out); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-08_ssd.fits, IC, binned, photon/s. Centred at x = 103.7, y = 95.9 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-08_ssd_is"
 file = "20180829-08_ssd_is.png"
-caption = "g20180829-08_ssd.fits, IS, binned, photon/s. Centred on the star at x = 103.7, y = 95.9 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (no opposite pair of spots stands out); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-08_ssd.fits, IS, binned, photon/s. Centred at x = 103.7, y = 95.9 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-08_ssd_ic_ir"
 file = "20180829-08_ssd_ic_ir.png"
-caption = "g20180829-08_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred on the star at x = 103.7, y = 95.9 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (no opposite pair of spots stands out); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-08_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred at x = 103.7, y = 95.9 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-09_drizzle"
 file = "20180829-09_drizzle.png"
-caption = "g20180829-09_drizzle.fits, SCI, photon/s. Centred on the star at x = 103.6, y = 95.9 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-09_drizzle.fits, SCI, photon/s. Centred at x = 103.6, y = 95.9 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-09_ssd_ic"
 file = "20180829-09_ssd_ic.png"
-caption = "g20180829-09_ssd.fits, IC, binned, photon/s. Centred on the star at x = 103.6, y = 95.9 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-09_ssd.fits, IC, binned, photon/s. Centred at x = 103.6, y = 95.9 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-09_ssd_is"
 file = "20180829-09_ssd_is.png"
-caption = "g20180829-09_ssd.fits, IS, binned, photon/s. Centred on the star at x = 103.6, y = 95.9 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-09_ssd.fits, IS, binned, photon/s. Centred at x = 103.6, y = 95.9 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-09_ssd_ic_ir"
 file = "20180829-09_ssd_ic_ir.png"
-caption = "g20180829-09_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred on the star at x = 103.6, y = 95.9 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-09_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred at x = 103.6, y = 95.9 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-13_drizzle"
 file = "20180829-13_drizzle.png"
-caption = "g20180829-13_drizzle.fits, SCI, photon/s. Centred on the star at x = 149.7, y = 181.9 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); the core fit is rejected."
+caption = "g20180829-13_drizzle.fits, SCI, photon/s. Centred at x = 149.7, y = 181.9 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-13_ssd_ic"
 file = "20180829-13_ssd_ic.png"
-caption = "g20180829-13_ssd.fits, IC, binned, photon/s. Centred on the star at x = 149.7, y = 181.9 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); the core fit is rejected."
+caption = "g20180829-13_ssd.fits, IC, binned, photon/s. Centred at x = 149.7, y = 181.9 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-13_ssd_is"
 file = "20180829-13_ssd_is.png"
-caption = "g20180829-13_ssd.fits, IS, binned, photon/s. Centred on the star at x = 149.7, y = 181.9 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); the core fit is rejected."
+caption = "g20180829-13_ssd.fits, IS, binned, photon/s. Centred at x = 149.7, y = 181.9 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-13_ssd_ic_ir"
 file = "20180829-13_ssd_ic_ir.png"
-caption = "g20180829-13_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred on the star at x = 149.7, y = 181.9 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); the core fit is rejected."
+caption = "g20180829-13_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred at x = 149.7, y = 181.9 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-14_drizzle"
 file = "20180829-14_drizzle.png"
-caption = "g20180829-14_drizzle.fits, SCI, photon/s. Centred on the star at x = 94.6, y = 161.3 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-14_drizzle.fits, SCI, photon/s. Centred at x = 94.6, y = 161.3 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-14_ssd_ic"
 file = "20180829-14_ssd_ic.png"
-caption = "g20180829-14_ssd.fits, IC, binned, photon/s. Centred on the star at x = 94.6, y = 161.3 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-14_ssd.fits, IC, binned, photon/s. Centred at x = 94.6, y = 161.3 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-14_ssd_is"
 file = "20180829-14_ssd_is.png"
-caption = "g20180829-14_ssd.fits, IS, binned, photon/s. Centred on the star at x = 94.6, y = 161.3 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-14_ssd.fits, IS, binned, photon/s. Centred at x = 94.6, y = 161.3 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-14_ssd_ic_ir"
 file = "20180829-14_ssd_ic_ir.png"
-caption = "g20180829-14_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred on the star at x = 94.6, y = 161.3 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-14_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred at x = 94.6, y = 161.3 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-15_drizzle"
 file = "20180829-15_drizzle.png"
-caption = "g20180829-15_drizzle.fits, SCI, photon/s. Centred on the star at x = 94.9, y = 161.4 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-15_drizzle.fits, SCI, photon/s. Centred at x = 94.9, y = 161.4 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-15_ssd_ic"
 file = "20180829-15_ssd_ic.png"
-caption = "g20180829-15_ssd.fits, IC, binned, photon/s. Centred on the star at x = 94.9, y = 161.4 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-15_ssd.fits, IC, binned, photon/s. Centred at x = 94.9, y = 161.4 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-15_ssd_is"
 file = "20180829-15_ssd_is.png"
-caption = "g20180829-15_ssd.fits, IS, binned, photon/s. Centred on the star at x = 94.9, y = 161.4 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-15_ssd.fits, IS, binned, photon/s. Centred at x = 94.9, y = 161.4 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-15_ssd_ic_ir"
 file = "20180829-15_ssd_ic_ir.png"
-caption = "g20180829-15_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred on the star at x = 94.9, y = 161.4 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-15_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred at x = 94.9, y = 161.4 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-16_drizzle"
 file = "20180829-16_drizzle.png"
-caption = "g20180829-16_drizzle.fits, SCI, photon/s. Centred on the star at x = 95.1, y = 161.4 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-16_drizzle.fits, SCI, photon/s. Centred at x = 95.1, y = 161.4 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-16_ssd_ic"
 file = "20180829-16_ssd_ic.png"
-caption = "g20180829-16_ssd.fits, IC, binned, photon/s. Centred on the star at x = 95.1, y = 161.4 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-16_ssd.fits, IC, binned, photon/s. Centred at x = 95.1, y = 161.4 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-16_ssd_is"
 file = "20180829-16_ssd_is.png"
-caption = "g20180829-16_ssd.fits, IS, binned, photon/s. Centred on the star at x = 95.1, y = 161.4 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-16_ssd.fits, IS, binned, photon/s. Centred at x = 95.1, y = 161.4 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20180829-16_ssd_ic_ir"
 file = "20180829-16_ssd_ic_ir.png"
-caption = "g20180829-16_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred on the star at x = 95.1, y = 161.4 (0 based): where the run's WCS places the target (star reference: not measured: the array centre), not measured: no spot centre (the best spot cross lies on the edge of its search); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20180829-16_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred at x = 95.1, y = 161.4 (0 based): the rotation centre, where the run's WCS places the target (star reference: not measured: the array centre); the star against it is a check below."
 field_mas = 2007.2
 north_up = true
 
@@ -417,6 +417,46 @@ note = "g20180829-06_drizzle.fits, SCI header: the scale the products were made 
 name = "Star reference of the WCS"
 value = "not measured: the array centre (wcs)"
 note = "reduce/20180829/r1/fixes.toml [geometry] targets, from campaign/wcscal.toml: measured on this target's data, borrowed from another target's acquisition, or the array centre."
+
+[[checks]]
+name = "Star against the rotation centre, 20180829-06"
+value = "not measured"
+note = "starref.csv: no spot cross or core found"
+
+[[checks]]
+name = "Star against the rotation centre, 20180829-07"
+value = "not measured"
+note = "starref.csv: no spot cross or core found"
+
+[[checks]]
+name = "Star against the rotation centre, 20180829-08"
+value = "not measured"
+note = "starref.csv: no spot cross or core found"
+
+[[checks]]
+name = "Star against the rotation centre, 20180829-09"
+value = "not measured"
+note = "starref.csv: no spot cross or core found"
+
+[[checks]]
+name = "Star against the rotation centre, 20180829-13_2"
+value = "not measured"
+note = "starref.csv: no spot cross or core found"
+
+[[checks]]
+name = "Star against the rotation centre, 20180829-14"
+value = "not measured"
+note = "starref.csv: no spot cross or core found"
+
+[[checks]]
+name = "Star against the rotation centre, 20180829-15"
+value = "not measured"
+note = "starref.csv: no spot cross or core found"
+
+[[checks]]
+name = "Star against the rotation centre, 20180829-16"
+value = "not measured"
+note = "starref.csv: no spot cross or core found"
 
 [[checks]]
 name = "Band that reached MEC"

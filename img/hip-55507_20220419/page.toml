@@ -24,84 +24,84 @@ notices = [
 [[figures]]
 slot = "20220419-06_drizzle"
 file = "20220419-06_drizzle.png"
-caption = "g20220419-06_drizzle.fits, SCI, photon/s. Centred on the star at x = 77.2, y = 182.3 (0 based): where the run's WCS places the target (star reference: measured for this target), not measured: no spot centre (no opposite pair of spots stands out); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20220419-06_drizzle.fits, SCI, photon/s. Centred at x = 77.2, y = 182.3 (0 based): the rotation centre, where the run's WCS places the target (star reference: measured for this target); the star against it is a check below."
 field_mas = 1995.3
 north_up = true
 
 [[figures]]
 slot = "20220419-06_ssd_ic"
 file = "20220419-06_ssd_ic.png"
-caption = "g20220419-06_ssd.fits, IC, binned, photon/s. Centred on the star at x = 77.2, y = 182.3 (0 based): where the run's WCS places the target (star reference: measured for this target), not measured: no spot centre (no opposite pair of spots stands out); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20220419-06_ssd.fits, IC, binned, photon/s. Centred at x = 77.2, y = 182.3 (0 based): the rotation centre, where the run's WCS places the target (star reference: measured for this target); the star against it is a check below."
 field_mas = 1995.3
 north_up = true
 
 [[figures]]
 slot = "20220419-06_ssd_is"
 file = "20220419-06_ssd_is.png"
-caption = "g20220419-06_ssd.fits, IS, binned, photon/s. Centred on the star at x = 77.2, y = 182.3 (0 based): where the run's WCS places the target (star reference: measured for this target), not measured: no spot centre (no opposite pair of spots stands out); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20220419-06_ssd.fits, IS, binned, photon/s. Centred at x = 77.2, y = 182.3 (0 based): the rotation centre, where the run's WCS places the target (star reference: measured for this target); the star against it is a check below."
 field_mas = 1995.3
 north_up = true
 
 [[figures]]
 slot = "20220419-06_ssd_ic_ir"
 file = "20220419-06_ssd_ic_ir.png"
-caption = "g20220419-06_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred on the star at x = 77.2, y = 182.3 (0 based): where the run's WCS places the target (star reference: measured for this target), not measured: no spot centre (no opposite pair of spots stands out); no core: the brightest pixel within 5 px of the WCS star is not over 2.5 times the median 3 to 6 FWHM about it."
+caption = "g20220419-06_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred at x = 77.2, y = 182.3 (0 based): the rotation centre, where the run's WCS places the target (star reference: measured for this target); the star against it is a check below."
 field_mas = 1995.3
 north_up = true
 
 [[figures]]
 slot = "20220419-05_drizzle"
 file = "20220419-05_drizzle.png"
-caption = "g20220419-05_drizzle.fits, SCI, photon/s. Centred on the star at x = 104.5, y = 178.0 (0 based): provisional: the satellite spot centre (two pairs, provisional; ± 1.01 px: the pairs' spread 0.16 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
+caption = "g20220419-05_drizzle.fits, SCI, photon/s. Centred at x = 104.3, y = 178.5 (0 based): the rotation centre, where the run's WCS places the target (star reference: measured for this target); the star against it is a check below. The star as measured on this drizzle lies at x = 104.5, y = 178.0, 0.5 px from the centre: provisional: the satellite spot centre (two pairs, provisional; ± 1.01 px: the pairs' spread 0.16 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
 field_mas = 1995.3
 north_up = true
 
 [[figures]]
 slot = "20220419-05_ssd_ic"
 file = "20220419-05_ssd_ic.png"
-caption = "g20220419-05_ssd.fits, IC, binned, photon/s. Centred on the star at x = 104.5, y = 178.0 (0 based), found on g20220419-05_drizzle.fits: provisional: the satellite spot centre (two pairs, provisional; ± 1.01 px: the pairs' spread 0.16 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
+caption = "g20220419-05_ssd.fits, IC, binned, photon/s. Centred at x = 104.3, y = 178.5 (0 based): the rotation centre, where the run's WCS places the target (star reference: measured for this target); the star against it is a check below. The star as measured on g20220419-05_drizzle.fits lies at x = 104.5, y = 178.0, 0.5 px from the centre: provisional: the satellite spot centre (two pairs, provisional; ± 1.01 px: the pairs' spread 0.16 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
 field_mas = 1995.3
 north_up = true
 
 [[figures]]
 slot = "20220419-05_ssd_is"
 file = "20220419-05_ssd_is.png"
-caption = "g20220419-05_ssd.fits, IS, binned, photon/s. Centred on the star at x = 104.5, y = 178.0 (0 based), found on g20220419-05_drizzle.fits: provisional: the satellite spot centre (two pairs, provisional; ± 1.01 px: the pairs' spread 0.16 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
+caption = "g20220419-05_ssd.fits, IS, binned, photon/s. Centred at x = 104.3, y = 178.5 (0 based): the rotation centre, where the run's WCS places the target (star reference: measured for this target); the star against it is a check below. The star as measured on g20220419-05_drizzle.fits lies at x = 104.5, y = 178.0, 0.5 px from the centre: provisional: the satellite spot centre (two pairs, provisional; ± 1.01 px: the pairs' spread 0.16 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
 field_mas = 1995.3
 north_up = true
 
 [[figures]]
 slot = "20220419-05_ssd_ic_ir"
 file = "20220419-05_ssd_ic_ir.png"
-caption = "g20220419-05_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred on the star at x = 104.5, y = 178.0 (0 based), found on g20220419-05_drizzle.fits: provisional: the satellite spot centre (two pairs, provisional; ± 1.01 px: the pairs' spread 0.16 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
+caption = "g20220419-05_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred at x = 104.3, y = 178.5 (0 based): the rotation centre, where the run's WCS places the target (star reference: measured for this target); the star against it is a check below. The star as measured on g20220419-05_drizzle.fits lies at x = 104.5, y = 178.0, 0.5 px from the centre: provisional: the satellite spot centre (two pairs, provisional; ± 1.01 px: the pairs' spread 0.16 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
 field_mas = 1995.3
 north_up = true
 
 [[figures]]
 slot = "20220419-07_drizzle"
 file = "20220419-07_drizzle.png"
-caption = "g20220419-07_drizzle.fits, SCI, photon/s. Centred on the star at x = 103.2, y = 185.1 (0 based): provisional: the satellite spot centre (two pairs, provisional; ± 1.14 px: the pairs' spread 0.54 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
+caption = "g20220419-07_drizzle.fits, SCI, photon/s. Centred at x = 103.9, y = 183.0 (0 based): the rotation centre, where the run's WCS places the target (star reference: measured for this target); the star against it is a check below. The star as measured on this drizzle lies at x = 103.2, y = 185.1, 2.2 px from the centre: provisional: the satellite spot centre (two pairs, provisional; ± 1.14 px: the pairs' spread 0.54 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
 field_mas = 1995.3
 north_up = true
 
 [[figures]]
 slot = "20220419-07_ssd_ic"
 file = "20220419-07_ssd_ic.png"
-caption = "g20220419-07_ssd.fits, IC, binned, photon/s. Centred on the star at x = 103.2, y = 185.1 (0 based), found on g20220419-07_drizzle.fits: provisional: the satellite spot centre (two pairs, provisional; ± 1.14 px: the pairs' spread 0.54 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
+caption = "g20220419-07_ssd.fits, IC, binned, photon/s. Centred at x = 103.9, y = 183.0 (0 based): the rotation centre, where the run's WCS places the target (star reference: measured for this target); the star against it is a check below. The star as measured on g20220419-07_drizzle.fits lies at x = 103.2, y = 185.1, 2.2 px from the centre: provisional: the satellite spot centre (two pairs, provisional; ± 1.14 px: the pairs' spread 0.54 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
 field_mas = 1995.3
 north_up = true
 
 [[figures]]
 slot = "20220419-07_ssd_is"
 file = "20220419-07_ssd_is.png"
-caption = "g20220419-07_ssd.fits, IS, binned, photon/s. Centred on the star at x = 103.2, y = 185.1 (0 based), found on g20220419-07_drizzle.fits: provisional: the satellite spot centre (two pairs, provisional; ± 1.14 px: the pairs' spread 0.54 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
+caption = "g20220419-07_ssd.fits, IS, binned, photon/s. Centred at x = 103.9, y = 183.0 (0 based): the rotation centre, where the run's WCS places the target (star reference: measured for this target); the star against it is a check below. The star as measured on g20220419-07_drizzle.fits lies at x = 103.2, y = 185.1, 2.2 px from the centre: provisional: the satellite spot centre (two pairs, provisional; ± 1.14 px: the pairs' spread 0.54 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
 field_mas = 1995.3
 north_up = true
 
 [[figures]]
 slot = "20220419-07_ssd_ic_ir"
 file = "20220419-07_ssd_ic_ir.png"
-caption = "g20220419-07_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred on the star at x = 103.2, y = 185.1 (0 based), found on g20220419-07_drizzle.fits: provisional: the satellite spot centre (two pairs, provisional; ± 1.14 px: the pairs' spread 0.54 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
+caption = "g20220419-07_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred at x = 103.9, y = 183.0 (0 based): the rotation centre, where the run's WCS places the target (star reference: measured for this target); the star against it is a check below. The star as measured on g20220419-07_drizzle.fits lies at x = 103.2, y = 185.1, 2.2 px from the centre: provisional: the satellite spot centre (two pairs, provisional; ± 1.14 px: the pairs' spread 0.54 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
 field_mas = 1995.3
 north_up = true
 
@@ -304,11 +304,42 @@ value = "measured for this target (wcs_HIP_55507)"
 note = "reduce/20220419/r1/fixes.toml [geometry] targets, from campaign/wcscal.toml: measured on this target's data, borrowed from another target's acquisition, or the array centre."
 
 [[checks]]
+name = "Star against the rotation centre, 20220419-05_2"
+value = "(-0.07, +0.28) px from 18 dwells"
+note = "starref.csv: the satellite spot cross in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.20 px; scatter over 18 dwells fitted alone (0.45, 0.33) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
+result = "pass"
+
+[[checks]]
+name = "Star against the rotation centre, 20220419-05_4"
+value = "not measured"
+note = "starref.csv: no spot cross or core found"
+
+[[checks]]
+name = "Star against the rotation centre, 20220419-06_1"
+value = "not measured"
+note = "starref.csv: no spot cross or core found"
+
+[[checks]]
+name = "Star against the rotation centre, 20220419-06_2"
+value = "not measured"
+note = "starref.csv: no spot cross or core found"
+
+[[checks]]
+name = "Star against the rotation centre, 20220419-06_3"
+value = "not measured"
+note = "starref.csv: no spot cross or core found"
+
+[[checks]]
+name = "Star against the rotation centre, 20220419-07"
+value = "not measured"
+note = "starref.csv: no spot cross or core found"
+
+[[checks]]
 name = "Band that reached MEC"
 value = "900 to 1120 nm reached MEC (the product's range 900 to 1400 nm)"
 note = "reduce/20220419/r1/fixes.toml [bands] outputs for the products shown (g20220419-06_drizzle, g20220419-06_ssd, g20220419-06_ssd_binfree, g20220419-05_drizzle, g20220419-05_ssd, g20220419-05_ssd_binfree, g20220419-07_drizzle, g20220419-07_ssd, g20220419-07_ssd_binfree), from the CHARIS pickoff record and the laser gate (mec-arv, mec-x91)."
 
 [[checks]]
 name = "Data fixes the run applied"
-value = "mec-8e2 (raw data binney can read), mec-9gn (observations, second by second), mec-7rg (target positions at the epoch), mec-by2 (dither logs and stare dwells), mec-1bs (laser sequences), mec-u09 (darks (optional)), mec-btt (beammap the readout loaded), mec-ehk (board clock corrections), mec-l66 (live boards and packet loss), mec-ga2 (WCS: the observing run's geometry and the star's reference), mec-cz3 (paths and the Parquet cache), mec-82c (slow dither moves not checked frame by frame), mec-ds8 (bolide attachmeta on the draft), mec-ga2 (sky frame products: can the WCS place the star), outputs (standard products), mec-arv (light reaching MEC (CHARIS pickoff)), mec-e80 (settings and links), mec-1no (calibrations as bolide resolves them)"
+value = "mec-8e2 (raw data binney can read), mec-9gn (observations, second by second), mec-7rg (target positions at the epoch), mec-by2 (dither logs and stare dwells), mec-1bs (laser sequences), mec-u09 (darks (optional)), mec-btt, mec-ehk (board clock corrections), mec-l66 (live boards and packet loss), mec-ga2 (WCS: the observing run's geometry and the star's reference), mec-cz3 (paths and the Parquet cache), mec-82c (slow dither moves not checked frame by frame), mec-ds8 (bolide attachmeta on the draft), mec-ga2 (sky frame products: can the WCS place the star), outputs (standard products), mec-arv (light reaching MEC (CHARIS pickoff)), mec-e80 (settings and links), mec-1no (calibrations as bolide resolves them)"
 note = "reduce/20220419/r1/fixes.toml, written by mecana/run.py. Its flags for this target, by the layer's label (mecana/run.py FLAG_LABELS): AO loop open (mec-7hf) (20220419-07); CONEX position partly unknown (20220419-05_1); wavecal over 2 h away (20220419-05_1, 20220419-05_2, 20220419-05_3, 20220419-05_4, 20220419-06_1, 20220419-06_2, 20220419-06_3, 20220419-07); line-fit flat; setup pieces left out (20220419-05_1, 20220419-05_3); under half in settled dwells (20220419-06_2); band cut by the CHARIS pickoff (mec-arv) (20220419-05_2, 20220419-05_4, 20220419-06_1, 20220419-06_2, 20220419-06_3, 20220419-07)."

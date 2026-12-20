@@ -18,28 +18,28 @@ notices = []
 [[figures]]
 slot = "drizzle"
 file = "drizzle.png"
-caption = "g20201006-08_drizzle.fits, SCI, photon/s. Centred on the star at x = 137.9, y = 106.5 (0 based): provisional: the satellite spot centre (one pair, provisional; ± 1.08 px: the pairs' spread 0.40 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
+caption = "g20201006-08_drizzle.fits, SCI, photon/s. Centred at x = 140.2, y = 105.8 (0 based): the rotation centre, where the run's WCS places the target (star reference: measured for this target); the star against it is a check below. The star as measured on this drizzle lies at x = 137.9, y = 106.5, 2.4 px from the centre: provisional: the satellite spot centre (one pair, provisional; ± 1.08 px: the pairs' spread 0.40 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "ssd_ic"
 file = "ssd_ic.png"
-caption = "g20201006-08_ssd.fits, IC, binned, photon/s. Centred on the star at x = 137.9, y = 106.5 (0 based), found on g20201006-08_drizzle.fits: provisional: the satellite spot centre (one pair, provisional; ± 1.08 px: the pairs' spread 0.40 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
+caption = "g20201006-08_ssd.fits, IC, binned, photon/s. Centred at x = 140.2, y = 105.8 (0 based): the rotation centre, where the run's WCS places the target (star reference: measured for this target); the star against it is a check below. The star as measured on g20201006-08_drizzle.fits lies at x = 137.9, y = 106.5, 2.4 px from the centre: provisional: the satellite spot centre (one pair, provisional; ± 1.08 px: the pairs' spread 0.40 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "ssd_is"
 file = "ssd_is.png"
-caption = "g20201006-08_ssd.fits, IS, binned, photon/s. Centred on the star at x = 137.9, y = 106.5 (0 based), found on g20201006-08_drizzle.fits: provisional: the satellite spot centre (one pair, provisional; ± 1.08 px: the pairs' spread 0.40 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
+caption = "g20201006-08_ssd.fits, IS, binned, photon/s. Centred at x = 140.2, y = 105.8 (0 based): the rotation centre, where the run's WCS places the target (star reference: measured for this target); the star against it is a check below. The star as measured on g20201006-08_drizzle.fits lies at x = 137.9, y = 106.5, 2.4 px from the centre: provisional: the satellite spot centre (one pair, provisional; ± 1.08 px: the pairs' spread 0.40 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "ssd_ic_ir"
 file = "ssd_ic_ir.png"
-caption = "g20201006-08_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred on the star at x = 137.9, y = 106.5 (0 based), found on g20201006-08_drizzle.fits: provisional: the satellite spot centre (one pair, provisional; ± 1.08 px: the pairs' spread 0.40 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
+caption = "g20201006-08_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred at x = 140.2, y = 105.8 (0 based): the rotation centre, where the run's WCS places the target (star reference: measured for this target); the star against it is a check below. The star as measured on g20201006-08_drizzle.fits lies at x = 137.9, y = 106.5, 2.4 px from the centre: provisional: the satellite spot centre (one pair, provisional; ± 1.08 px: the pairs' spread 0.40 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
 field_mas = 2007.2
 north_up = true
 
@@ -182,11 +182,53 @@ value = "measured for this target (wcs_HIP_109427)"
 note = "reduce/20201006/v5/fixes.toml [geometry] targets, from campaign/wcscal.toml: measured on this target's data, borrowed from another target's acquisition, or the array centre."
 
 [[checks]]
+name = "Star against the rotation centre, 20201006-07_1"
+value = "(-4.00, -0.52) px from 1 dwells"
+note = "starref.csv: the satellite spot cross in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.73 px; no dwell fitted alone; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
+result = "flag"
+
+[[checks]]
+name = "Star against the rotation centre, 20201006-07_2"
+value = "(-4.27, -0.93) px from 10 dwells"
+note = "starref.csv: the satellite spot cross in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.39 px; scatter over 9 dwells fitted alone (0.75, 0.70) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
+result = "flag"
+
+[[checks]]
+name = "Star against the rotation centre, 20201006-08_2"
+value = "(-2.48, +0.10) px from 36 dwells"
+note = "starref.csv: the satellite spot cross in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.20 px; scatter over 35 dwells fitted alone (0.54, 0.26) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
+result = "flag"
+
+[[checks]]
+name = "Star against the rotation centre, 20201006-09"
+value = "(-1.00, +0.51) px from 1 dwells"
+note = "starref.csv: the satellite spot cross in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.20 px; no dwell fitted alone; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
+result = "flag"
+
+[[checks]]
+name = "Star against the rotation centre, 20201006-10"
+value = "(-0.25, +0.77) px from 1 dwells"
+note = "starref.csv: the satellite spot cross in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.20 px; no dwell fitted alone; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
+result = "flag"
+
+[[checks]]
+name = "Star against the rotation centre, 20201006-11"
+value = "(+0.26, +1.11) px from 1 dwells"
+note = "starref.csv: the satellite spot cross in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.45 px; no dwell fitted alone; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
+result = "flag"
+
+[[checks]]
+name = "Star against the rotation centre, 20201006-12"
+value = "(+0.72, +1.38) px from 1 dwells"
+note = "starref.csv: the satellite spot cross in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.63 px; no dwell fitted alone; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
+result = "flag"
+
+[[checks]]
 name = "Band that reached MEC"
 value = "not recorded in the archive (no pickoff record): the products assume light across 900 to 1400 nm; 938 s with no pickoff record"
 note = "reduce/20201006/v5/fixes.toml [bands] outputs for the products shown (g20201006-08_drizzle, g20201006-08_ssd, g20201006-08_ssd_binfree), from the CHARIS pickoff record and the laser gate (mec-arv, mec-x91)."
 
 [[checks]]
 name = "Data fixes the run applied"
-value = "mec-8e2 (raw data binney can read), mec-9gn (observations, second by second), mec-7rg (target positions at the epoch), mec-by2 (dither logs and stare dwells), mec-1bs (laser sequences), mec-u09 (darks (optional)), mec-btt (beammap the readout loaded), mec-ehk (board clock corrections), mec-l66 (live boards and packet loss), mec-ga2 (WCS: the observing run's geometry and the star's reference), mec-cz3 (paths and the Parquet cache), mec-82c (slow dither moves not checked frame by frame), mec-ds8 (bolide attachmeta on the draft), mec-ga2 (sky frame products: can the WCS place the star), outputs (standard products), mec-arv (light reaching MEC (CHARIS pickoff)), mec-e80 (settings and links), mec-1no (calibrations as bolide resolves them)"
+value = "mec-8e2 (raw data binney can read), mec-9gn (observations, second by second), mec-7rg (target positions at the epoch), mec-by2 (dither logs and stare dwells), mec-1bs (laser sequences), mec-u09 (darks (optional)), mec-btt, mec-ehk (board clock corrections), mec-l66 (live boards and packet loss), mec-ga2 (WCS: the observing run's geometry and the star's reference), mec-cz3 (paths and the Parquet cache), mec-82c (slow dither moves not checked frame by frame), mec-ds8 (bolide attachmeta on the draft), mec-ga2 (sky frame products: can the WCS place the star), outputs (standard products), mec-arv (light reaching MEC (CHARIS pickoff)), mec-e80 (settings and links), mec-1no (calibrations as bolide resolves them)"
 note = "reduce/20201006/v5/fixes.toml, written by mecana/run.py. Its flags for this target, by the layer's label (mecana/run.py FLAG_LABELS): log and machine filters disagree (20201006-07_1); CONEX position partly unknown (20201006-07_2); wavecal over 2 h away (20201006-09, 20201006-10, 20201006-11, 20201006-12); dark from another state, same readout; setup pieces left out (20201006-08_1)."
