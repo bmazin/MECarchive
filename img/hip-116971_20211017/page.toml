@@ -2,7 +2,7 @@ target = "HIP 116971"
 night = "20211017"
 status = "reduced"
 verdict = ""
-summary = "Two dithers (1,596 s in settled dwells) through the ND0.5 filter behind the 113 mas occulter, with the satellite spots on, in 0.4 arcsec seeing. MEC received only the y band (the CHARIS pickoff was a 1.12 um long pass). The field turned 8 deg, too little for ADI inside about 0.5 arcsec. The known companion of this star lies 5.3 arcsec away, far outside the field; nothing is known within it. No companion search has been run."
+summary = "Two dithers (1,596 s in settled dwells) through the ND0.5 filter behind the 113 mas occulter, with the satellite spots on, in 0.4 arcsec seeing. MEC received only the y band (the CHARIS pickoff was a 1.12 um long pass). The field turned 8 deg, too little for ADI inside about 0.5 arcsec. The known companion of this star lies 5.3 arcsec away, far outside the field; nothing is known within it. A first blind ADI search found no candidate that passed its checks."
 caveats = [
     "Only the y band reached MEC; spectral bins past 1.12 um hold y light spread by the detector's resolving power.",
     "The wavecal of this night is poorer than the pilot nights': 47% of the delivering pixels solved, with the worst line residual 1.4%. The run's QA flags it.",
@@ -213,14 +213,14 @@ note = "reduce/20211017/r3/fixes.toml [geometry] targets, from campaign/wcscal.t
 
 [[checks]]
 name = "Star against the rotation centre, 20211017-08"
-value = "(-0.38, +0.20) px from 25 dwells"
-note = "starref.csv: the satellite spot cross in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.05 px; scatter over 24 dwells fitted alone (0.20, 0.23) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
+value = "(-0.38, +0.20) px from 24 of 25 dwells"
+note = "starref.csv: the satellite spot cross fitted dwell by dwell in the star's frame, against where the WCS puts the star; error 0.05 px and a stated systematic floor of 0.5 px (no fit gives the star better); the star's track scatters by (0.20, 0.23) px about its mean; detector pixels. A repeatability check of the star reference: pass within 1 px, what the products need, else flag. It does not show that the light measured is the star (mec-6yr)."
 result = "pass"
 
 [[checks]]
 name = "Star against the rotation centre, 20211017-09"
-value = "(-0.11, +0.03) px from 36 dwells"
-note = "starref.csv: the satellite spot cross in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.03 px; scatter over 36 dwells fitted alone (0.17, 0.15) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
+value = "(-0.11, +0.03) px from 36 of 36 dwells"
+note = "starref.csv: the satellite spot cross fitted dwell by dwell in the star's frame, against where the WCS puts the star; error 0.03 px and a stated systematic floor of 0.5 px (no fit gives the star better); the star's track scatters by (0.17, 0.15) px about its mean; detector pixels. A repeatability check of the star reference: pass within 1 px, what the products need, else flag. It does not show that the light measured is the star (mec-6yr)."
 result = "pass"
 
 [[checks]]

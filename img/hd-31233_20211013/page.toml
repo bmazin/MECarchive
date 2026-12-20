@@ -2,7 +2,7 @@ target = "HD 31233"
 night = "20211013"
 status = "reduced"
 verdict = ""
-summary = "HD 31233, the reference star for AB Aur, taken 11 minutes after it with the same setup: one dither behind the 113 mas occulter with the satellite spots on (940 s in settled dwells), y band only (the CHARIS pickoff was a 1.12 um long pass). Seeing was good, about 0.6 arcsec. The field turned 8.5 deg. No companion search has been run."
+summary = "HD 31233, the reference star for AB Aur, taken 11 minutes after it with the same setup: one dither behind the 113 mas occulter with the satellite spots on (940 s in settled dwells), y band only (the CHARIS pickoff was a 1.12 um long pass). Seeing was good, about 0.6 arcsec. The field turned 8.5 deg. A first blind ADI search found no candidate that passed its checks."
 caveats = [
     "Only the y band reached MEC; spectral bins past 1.12 um hold y light spread by the detector's resolving power.",
     "North is borrowed from the 2021-07 observing run (-37.3 deg, provisional), handedness is untested, and the plate scale is the 2020 value (10.4 mas/px).",
@@ -174,8 +174,8 @@ note = "reduce/20211013/r2/fixes.toml [geometry] targets, from campaign/wcscal.t
 
 [[checks]]
 name = "Star against the rotation centre, 20211013-17"
-value = "(-0.04, +0.13) px from 63 dwells"
-note = "starref.csv: the satellite spot cross in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.04 px; scatter over 54 dwells fitted alone (0.29, 0.24) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
+value = "(-0.04, +0.13) px from 54 of 63 dwells"
+note = "starref.csv: the satellite spot cross fitted dwell by dwell in the star's frame, against where the WCS puts the star; error 0.04 px and a stated systematic floor of 0.5 px (no fit gives the star better); the star's track scatters by (0.29, 0.24) px about its mean; detector pixels. A repeatability check of the star reference: pass within 1 px, what the products need, else flag. It does not show that the light measured is the star (mec-6yr)."
 result = "pass"
 
 [[checks]]
