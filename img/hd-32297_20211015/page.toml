@@ -181,9 +181,8 @@ note = "reduce/20211015/r3/fixes.toml [geometry] targets, from campaign/wcscal.t
 
 [[checks]]
 name = "Star against the rotation centre, 20211015-07"
-value = "(+0.01, +0.14) px from 100 dwells"
-note = "starref.csv: the satellite spot cross in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.76 px; scatter over 83 dwells fitted alone (0.83, 2.17) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
-result = "pass"
+value = "not measured"
+note = "starref.csv: too few dwells fitted"
 
 [[checks]]
 name = "Band that reached MEC"

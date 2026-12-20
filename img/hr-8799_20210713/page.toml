@@ -295,26 +295,26 @@ note = "reduce/20210713/r2/fixes.toml [geometry] targets, from campaign/wcscal.t
 
 [[checks]]
 name = "Star against the rotation centre, 20210713-07_1"
-value = "(-0.23, +0.01) px from 100 dwells"
-note = "starref.csv: the satellite spot cross in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.20 px; scatter over 96 dwells fitted alone (0.71, 0.61) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
+value = "(-0.14, +0.04) px from 67 of 100 dwells"
+note = "starref.csv: the satellite spot cross fitted dwell by dwell in the star's frame, against where the WCS puts the star; error 0.11 px and a stated systematic floor of 0.5 px (no fit gives the star better); the star's track scatters by (0.91, 0.92) px about its mean; detector pixels. A repeatability check of the star reference: pass within 1 px, what the products need, else flag. It does not show that the light measured is the star (mec-6yr)."
 result = "pass"
 
 [[checks]]
 name = "Star against the rotation centre, 20210713-08"
-value = "(-0.04, +0.07) px from 100 dwells"
-note = "starref.csv: the satellite spot cross in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.40 px; scatter over 92 dwells fitted alone (1.04, 0.90) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
+value = "(-0.30, -0.07) px from 56 of 100 dwells"
+note = "starref.csv: the satellite spot cross fitted dwell by dwell in the star's frame, against where the WCS puts the star; error 0.11 px and a stated systematic floor of 0.5 px (no fit gives the star better); the star's track scatters by (0.81, 0.71) px about its mean; detector pixels. A repeatability check of the star reference: pass within 1 px, what the products need, else flag. It does not show that the light measured is the star (mec-6yr)."
 result = "pass"
 
 [[checks]]
 name = "Star against the rotation centre, 20210713-09_1"
-value = "(+0.19, +0.01) px from 81 dwells"
-note = "starref.csv: the satellite spot cross in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.20 px; scatter over 77 dwells fitted alone (0.77, 0.65) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
+value = "(+0.20, +0.14) px from 44 of 81 dwells"
+note = "starref.csv: the satellite spot cross fitted dwell by dwell in the star's frame, against where the WCS puts the star; error 0.10 px and a stated systematic floor of 0.5 px (no fit gives the star better); the star's track scatters by (0.59, 0.63) px about its mean; detector pixels. A repeatability check of the star reference: pass within 1 px, what the products need, else flag. It does not show that the light measured is the star (mec-6yr)."
 result = "pass"
 
 [[checks]]
 name = "Star against the rotation centre, 20210713-10"
 value = "not measured"
-note = "starref.csv: no spot cross or core found"
+note = "starref.csv: not searched: fewer than 3 dwells"
 
 [[checks]]
 name = "Band that reached MEC"

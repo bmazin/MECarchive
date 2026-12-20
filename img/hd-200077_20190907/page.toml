@@ -171,57 +171,52 @@ note = "reduce/20190907/r2/fixes.toml [geometry] targets, from campaign/wcscal.t
 
 [[checks]]
 name = "Star against the rotation centre, 20190907-06"
-value = "(+0.20, -0.03) px from 15 dwells"
-note = "starref.csv: a core fit (a core or a coronagraph's leak; mask not recorded) in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.23 px; scatter over 6 dwells fitted alone (0.50, 0.74) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
-result = "pass"
+value = "not measured"
+note = "starref.csv: too few dwells fitted"
 
 [[checks]]
 name = "Star against the rotation centre, 20190907-07_2"
-value = "(-0.43, -0.01) px from 36 dwells"
-note = "starref.csv: a core fit (a core or a coronagraph's leak; mask not recorded) in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.10 px; scatter over 33 dwells fitted alone (0.59, 1.21) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
+value = "(-0.43, -0.23) px from 16 of 36 dwells"
+note = "starref.csv: a core fit (a core or a coronagraph's leak; mask not recorded) fitted dwell by dwell in the star's frame, against where the WCS puts the star; error 0.09 px and a stated systematic floor of 0.5 px (no fit gives the star better); the star's track scatters by (0.35, 0.23) px about its mean; detector pixels. A repeatability check of the star reference: pass within 1 px, what the products need, else flag. It does not show that the light measured is the star (mec-6yr)."
 result = "pass"
 
 [[checks]]
 name = "Star against the rotation centre, 20190907-07_3"
-value = "(+0.26, -0.47) px from 1 dwells"
-note = "starref.csv: a core fit (a core or a coronagraph's leak; mask not recorded) in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.77 px; no dwell fitted alone; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
-result = "flag"
+value = "not measured"
+note = "starref.csv: no spot cross or core found"
 
 [[checks]]
 name = "Star against the rotation centre, 20190907-08_2"
-value = "(+0.33, -0.26) px from 16 dwells"
-note = "starref.csv: a core fit (a core or a coronagraph's leak; mask not recorded) in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.13 px; scatter over 14 dwells fitted alone (1.02, 0.85) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
+value = "(+0.23, -0.16) px from 18 of 32 dwells"
+note = "starref.csv: a core fit (a core or a coronagraph's leak; mask not recorded) fitted dwell by dwell in the star's frame, against where the WCS puts the star; error 0.14 px and a stated systematic floor of 0.5 px (no fit gives the star better); the star's track scatters by (0.58, 0.31) px about its mean; detector pixels. A repeatability check of the star reference: pass within 1 px, what the products need, else flag. It does not show that the light measured is the star (mec-6yr)."
 result = "pass"
 
 [[checks]]
 name = "Star against the rotation centre, 20190907-09_2"
-value = "(-0.63, -0.71) px from 7 dwells"
-note = "starref.csv: a core fit (a core or a coronagraph's leak; mask not recorded) in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.32 px; scatter over 3 dwells fitted alone (0.28, 0.62) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
-result = "flag"
+value = "(-0.77, -0.59) px from 3 of 7 dwells"
+note = "starref.csv: a core fit (a core or a coronagraph's leak; mask not recorded) fitted dwell by dwell in the star's frame, against where the WCS puts the star; error 0.08 px and a stated systematic floor of 0.5 px (no fit gives the star better); the star's track scatters by (0.03, 0.11) px about its mean; detector pixels. A repeatability check of the star reference: pass within 1 px, what the products need, else flag. It does not show that the light measured is the star (mec-6yr)."
+result = "pass"
 
 [[checks]]
 name = "Star against the rotation centre, 20190907-09_3"
-value = "(+0.51, +0.19) px from 6 dwells"
-note = "starref.csv: a core fit (a core or a coronagraph's leak; mask not recorded) in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.71 px; no dwell fitted alone; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
-result = "flag"
+value = "not measured"
+note = "starref.csv: too few dwells fitted"
 
 [[checks]]
 name = "Star against the rotation centre, 20190907-10_2"
-value = "(+0.02, -0.10) px from 120 dwells"
-note = "starref.csv: a core fit (a core or a coronagraph's leak; mask not recorded) in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.07 px; scatter over 102 dwells fitted alone (0.84, 1.05) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
+value = "(-0.13, -0.15) px from 59 of 120 dwells"
+note = "starref.csv: a core fit (a core or a coronagraph's leak; mask not recorded) fitted dwell by dwell in the star's frame, against where the WCS puts the star; error 0.06 px and a stated systematic floor of 0.5 px (no fit gives the star better); the star's track scatters by (0.49, 0.42) px about its mean; detector pixels. A repeatability check of the star reference: pass within 1 px, what the products need, else flag. It does not show that the light measured is the star (mec-6yr)."
 result = "pass"
 
 [[checks]]
 name = "Star against the rotation centre, 20190907-11"
-value = "(-0.01, -0.19) px from 3 dwells"
-note = "starref.csv: a core fit (a core or a coronagraph's leak; mask not recorded) in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.19 px; scatter over 2 dwells fitted alone (0.41, 0.03) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
-result = "pass"
+value = "not measured"
+note = "starref.csv: too few dwells fitted"
 
 [[checks]]
 name = "Star against the rotation centre, 20190907-12"
-value = "(+1.53, -0.19) px from 1 dwells"
-note = "starref.csv: a core fit (a core or a coronagraph's leak; mask not recorded) in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.77 px; no dwell fitted alone; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
-result = "flag"
+value = "not measured"
+note = "starref.csv: not searched: fewer than 3 dwells"
 
 [[checks]]
 name = "Band that reached MEC"

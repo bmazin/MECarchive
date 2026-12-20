@@ -185,7 +185,7 @@ note = "reduce/20190907/r2/fixes.toml [geometry] targets, from campaign/wcscal.t
 [[checks]]
 name = "Star against the rotation centre, 20190907-20_1"
 value = "not measured"
-note = "starref.csv: no spot cross or core found"
+note = "starref.csv: not searched: fewer than 3 dwells"
 
 [[checks]]
 name = "Star against the rotation centre, 20190907-20_2"
@@ -199,15 +199,13 @@ note = "starref.csv: no spot cross or core found"
 
 [[checks]]
 name = "Star against the rotation centre, 20190907-21_2"
-value = "(+0.00, -0.00) px from 12 dwells"
-note = "starref.csv: a core fit (a core or a coronagraph's leak; mask not recorded) in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.08 px; scatter over 9 dwells fitted alone (1.72, 0.94) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
-result = "pass"
+value = "not measured"
+note = "starref.csv: no spot cross or core found"
 
 [[checks]]
 name = "Star against the rotation centre, 20190907-22"
-value = "(+0.27, +0.23) px from 25 dwells"
-note = "starref.csv: a core fit (a core or a coronagraph's leak; mask not recorded) in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.23 px; scatter over 12 dwells fitted alone (1.49, 1.59) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
-result = "pass"
+value = "not measured"
+note = "starref.csv: no spot cross or core found"
 
 [[checks]]
 name = "Band that reached MEC"

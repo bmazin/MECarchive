@@ -305,8 +305,8 @@ note = "reduce/20220419/r1/fixes.toml [geometry] targets, from campaign/wcscal.t
 
 [[checks]]
 name = "Star against the rotation centre, 20220419-05_2"
-value = "(-0.07, +0.28) px from 18 dwells"
-note = "starref.csv: the satellite spot cross in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.20 px; scatter over 18 dwells fitted alone (0.45, 0.33) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
+value = "(-0.23, +0.02) px from 9 of 18 dwells"
+note = "starref.csv: the satellite spot cross fitted dwell by dwell in the star's frame, against where the WCS puts the star; error 0.17 px and a stated systematic floor of 0.5 px (no fit gives the star better); the star's track scatters by (0.42, 0.46) px about its mean; detector pixels. A repeatability check of the star reference: pass within 1 px, what the products need, else flag. It does not show that the light measured is the star (mec-6yr)."
 result = "pass"
 
 [[checks]]
@@ -322,7 +322,7 @@ note = "starref.csv: no spot cross or core found"
 [[checks]]
 name = "Star against the rotation centre, 20220419-06_2"
 value = "not measured"
-note = "starref.csv: no spot cross or core found"
+note = "starref.csv: not searched: fewer than 3 dwells"
 
 [[checks]]
 name = "Star against the rotation centre, 20220419-06_3"

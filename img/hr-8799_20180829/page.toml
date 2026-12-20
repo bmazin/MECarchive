@@ -426,12 +426,12 @@ note = "starref.csv: no spot cross or core found"
 [[checks]]
 name = "Star against the rotation centre, 20180829-07"
 value = "not measured"
-note = "starref.csv: no spot cross or core found"
+note = "starref.csv: not searched: fewer than 3 dwells"
 
 [[checks]]
 name = "Star against the rotation centre, 20180829-08"
 value = "not measured"
-note = "starref.csv: no spot cross or core found"
+note = "starref.csv: not searched: fewer than 3 dwells"
 
 [[checks]]
 name = "Star against the rotation centre, 20180829-09"
@@ -451,7 +451,7 @@ note = "starref.csv: no spot cross or core found"
 [[checks]]
 name = "Star against the rotation centre, 20180829-15"
 value = "not measured"
-note = "starref.csv: no spot cross or core found"
+note = "starref.csv: not searched: fewer than 3 dwells"
 
 [[checks]]
 name = "Star against the rotation centre, 20180829-16"

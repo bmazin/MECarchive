@@ -173,12 +173,12 @@ note = "reduce/20190907/r2/fixes.toml [geometry] targets, from campaign/wcscal.t
 [[checks]]
 name = "Star against the rotation centre, 20190907-02"
 value = "not measured"
-note = "starref.csv: a core fit (a core or a coronagraph's leak; mask not recorded), error 9.17 px, over the 1 px limit"
+note = "starref.csv: no spot cross or core found"
 
 [[checks]]
 name = "Star against the rotation centre, 20190907-03"
 value = "not measured"
-note = "starref.csv: a core fit (a core or a coronagraph's leak; mask not recorded), error 551 px, over the 1 px limit"
+note = "starref.csv: no spot cross or core found"
 
 [[checks]]
 name = "Band that reached MEC"

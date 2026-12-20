@@ -172,15 +172,13 @@ note = "reduce/20190907/r2/fixes.toml [geometry] targets, from campaign/wcscal.t
 
 [[checks]]
 name = "Star against the rotation centre, 20190907-04"
-value = "(-0.59, +0.18) px from 1 dwells"
-note = "starref.csv: a core fit (a core or a coronagraph's leak; mask not recorded) in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.46 px; no dwell fitted alone; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
-result = "flag"
+value = "not measured"
+note = "starref.csv: not searched: fewer than 3 dwells"
 
 [[checks]]
 name = "Star against the rotation centre, 20190907-05"
-value = "(-0.44, -0.57) px from 4 dwells"
-note = "starref.csv: a core fit (a core or a coronagraph's leak; mask not recorded) in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.32 px; scatter over 2 dwells fitted alone (0.34, 0.36) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
-result = "flag"
+value = "not measured"
+note = "starref.csv: too few dwells fitted"
 
 [[checks]]
 name = "Band that reached MEC"

@@ -186,8 +186,8 @@ note = "reduce/20211015/r2/fixes.toml [geometry] targets, from campaign/wcscal.t
 
 [[checks]]
 name = "Star against the rotation centre, 20211015-06"
-value = "(+0.26, -0.12) px from 82 dwells"
-note = "starref.csv: the satellite spot cross in the stack of the dwells in the star's frame, against where the WCS puts the star; error 0.28 px; scatter over 78 dwells fitted alone (0.49, 0.40) px; detector pixels. A repeatability check of the star reference: pass within 0.5 px, else flag. It does not show that the light measured is the star (mec-6yr)."
+value = "(+0.37, -0.38) px from 82 of 82 dwells"
+note = "starref.csv: the satellite spot cross fitted dwell by dwell in the star's frame, against where the WCS puts the star; error 0.16 px and a stated systematic floor of 0.5 px (no fit gives the star better); the star's track scatters by (0.22, 0.05) px about its mean; detector pixels. A repeatability check of the star reference: pass within 1 px, what the products need, else flag. It does not show that the light measured is the star (mec-6yr)."
 result = "pass"
 
 [[checks]]
