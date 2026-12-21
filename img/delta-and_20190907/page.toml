@@ -2,7 +2,10 @@ target = "Delta And"
 night = "20190907"
 status = "failed"
 verdict = ""
-summary = "The 5 x 5 dither at ND2.5 (25 dwells of 59 s, reconstructed from the photons: no dither log was written, mec-hwo), 900 to 1400 nm. The companion Ab (0.357 arcsec at PA 56 deg in 2014, Bottom et al. 2015) is not detected: in runs p2 and r1 few of the live pixels survive the masks, the dead columns 14 to 69 take the star or its surroundings in much of the dither, and no satellite spots were set. The large scale pattern of the drizzle (a dark disk with four bright patches) follows the dither's coverage, not the sky: it is centred on the exposure map, 31 px from the star. In runs p2 and r1 the epoch's wavecal solves few pixels, mostly below row 70 (mec-1j7); the calibration checks give the counts."
+summary = "The 5 x 5 dither at ND2.5 (25 dwells of 59 s, reconstructed from the photons: no dither log was written, mec-hwo), 900 to 1400 nm. The star position these products use is under review (see the caveat), so they say nothing yet about the companion Ab (0.357 arcsec at PA 56 deg in 2014, Bottom et al. 2015). In runs p2 and r1 few of the live pixels survive the masks, and the dead columns 14 to 69 take much of the field in much of the dither. In runs p2 and r1 the epoch's wavecal solves few pixels, mostly below row 70 (mec-1j7); the calibration checks give the counts."
+caveats = [
+    "The star position for this night is under review (mec-pub). The images are very likely centred on a satellite spot, not on the star: an occulter's hole with four bright spots about it lies about 37 px from the centre of the images. The star reference and these products will be corrected.",
+]
 notices = [
     "This run failed: its calibration QA fails. The checks that fail: Pixels the wavecal solved, of those delivering light; Median energy resolving power at 1100 nm; Pixels the products use, of those delivering light. Its products are shown for diagnosis, not for science.",
     "The wavelength calibration of these observations comes from laser data in another readout state: use band integrated products only, not spectral cubes or SDI (20190907-20_1, 20190907-20_2, 20190907-21_1, 20190907-21_2, 20190907-22).",
