@@ -4,7 +4,7 @@ status = "failed"
 verdict = ""
 summary = "Sigma Ori A and B, 0.26 arcsec apart and both resolved, without a coronagraph. The pair's orbit is known from interferometry, so this observation serves to calibrate MEC's plate scale and orientation."
 caveats = [
-    "A third, fainter blob on the far side of A from B keeps its place on the detector and is a reflection inside the instrument, not a star.",
+    "A third, fainter blob on the far side of A from B is most likely a reflection inside the instrument: the Trapezium showed one at nearly the same place on the detector five weeks later, and no star is known there.",
     "The wavelength calibration of this night is off by 1.4% at its worst laser line.",
 ]
 notices = [
