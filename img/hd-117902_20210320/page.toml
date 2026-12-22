@@ -1,0 +1,181 @@
+target = "HD 117902"
+night = "20210320"
+status = "reduced"
+verdict = ""
+summary = "First look at the run's standard products: 1 observations, 519 s. No summary has been written and no companion search has been run."
+run = "reduce/20210320/s1, a run of the layer drafted from the archive by mecana/run.py (config.toml, fixes.toml, commits.txt, and qa.json there)"
+commit = "bolide 5524ea9, binney 13a75dd"
+thumbnail = "drizzle.png"
+links = [
+    { label = "Wavecal summary", file = "wavecal1_summary.pdf" },
+    { label = "Pixel masks (pixcal)", file = "pixcal1.pdf" },
+    { label = "Flat (flatcal)", file = "flat1.pdf" },
+    { label = "Hot pixels in the dark (darkhot)", file = "darkhot1.pdf" },
+    { label = "WCS summary", file = "wcs_summary.pdf" },
+]
+notices = []
+
+[[figures]]
+slot = "drizzle"
+file = "drizzle.png"
+caption = "g20210320-06_drizzle.fits, SCI, photon/s. Centred at x = 94.4, y = 167.6 (0 based): the rotation centre, where the run's WCS places the target (star reference: provisional for this target (+- 1 px)); the star against it is a check below."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "ssd_ic"
+file = "ssd_ic.png"
+caption = "g20210320-06_ssd.fits, IC, binned, photon/s. Centred at x = 94.4, y = 167.6 (0 based): the rotation centre, where the run's WCS places the target (star reference: provisional for this target (+- 1 px)); the star against it is a check below."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "ssd_is"
+file = "ssd_is.png"
+caption = "g20210320-06_ssd.fits, IS, binned, photon/s. Centred at x = 94.4, y = 167.6 (0 based): the rotation centre, where the run's WCS places the target (star reference: provisional for this target (+- 1 px)); the star against it is a check below."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "ssd_ic_ir"
+file = "ssd_ic_ir.png"
+caption = "g20210320-06_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred at x = 94.4, y = 167.6 (0 based): the rotation centre, where the run's WCS places the target (star reference: provisional for this target (+- 1 px)); the star against it is a check below."
+field_mas = 2007.2
+north_up = true
+
+[[figures]]
+slot = "movie"
+file = "drizzle_movie.mp4"
+caption = "g20210320-06_drizzlemovie.mp4, as bolide renders it."
+
+[[checks]]
+name = "Calibration QA, the run's verdict"
+value = "pass"
+note = "reduce/20210320/s1/qa.json: each check gives pass, flag (a warning), fail, or unavailable (the run lacks its input, such as a dark or a beammap; not a failure); a set takes its worst check and the run its worst set. Reference: reduce/20201006/v4 (wavecal1)."
+result = "pass"
+
+[[checks]]
+name = "Pixels the wavecal solved, of those delivering light"
+value = "0.712 (reference 0.666)"
+note = "reduce/20210320/s1/qa.json, set wavecal1, check wavecal_solved_frac: mec-1no notes: solved over delivering. Limits (below): flag 0.55, fail 0.25."
+result = "pass"
+
+[[checks]]
+name = "Worst laser line's residual at the fitted centres (robust sd, %)"
+value = "0.602 (reference 0.584)"
+note = "reduce/20210320/s1/qa.json, set wavecal1, check worst_line_fit_residual_pct: pilot 20210713: reference 0.58; this is the residual at the fitted line centres, a lower bound on mec-1no's photon peak closure (limits 1.5, 2.5), which needs the wavecal branch's closure code. Limits (above): flag 1, fail 2."
+result = "pass"
+
+[[checks]]
+name = "Worst laser line's median bias at the fitted centres (%)"
+value = "0.478 (reference 0.431)"
+note = "reduce/20210320/s1/qa.json, set wavecal1, check worst_line_fit_bias_pct: pilot 20210713 (after review): the median offset of a line's fitted centre through the pixel's calibration; a common bias with no scatter would pass the residual check. Limits (above): flag 0.5, fail 1."
+result = "pass"
+
+[[checks]]
+name = "Fewest accepted line fits at one laser, against the others' median"
+value = "0.878 (reference 0.905)"
+note = "reduce/20210320/s1/qa.json, set wavecal1, check laser_accepted_ratio_min: fail from the laser gate (0.6); flag at 0.8 (pilot 20210713); a laser a recorded exception keeps is checked apart (laser_gate_exceptions). Limits (below): flag 0.8, fail 0.6."
+result = "pass"
+
+[[checks]]
+name = "Median trigger edge (nm)"
+value = "2300 (reference 2345)"
+note = "reduce/20210320/s1/qa.json, set wavecal1, check median_trigger_edge_nm: flag from mec-1no notes; fail where the edge reaches the band (1400 nm) within 100 nm (pilot 20210713); an edge of +inf cuts nothing. Limits (below): flag 1800, fail 1500."
+result = "pass"
+
+[[checks]]
+name = "Median energy resolving power at 1100 nm"
+value = "3.680 (reference 3.703)"
+note = "reduce/20210320/s1/qa.json, set wavecal1, check median_r_1100: pilot 20210713: reference 3.70, epoch D 3.4 to 3.5, January 2022 about 3; at the laser nearest 1100 nm (median_r_1100_nm). Limits (below): flag 3, fail 2.5."
+result = "pass"
+
+[[checks]]
+name = "Pixels the products use, of those delivering light"
+value = "0.625 (reference 0.605)"
+note = "reduce/20210320/s1/qa.json, set wavecal1, check used_frac_of_delivering: pilot 20210713: reference 0.60. Limits (below): flag 0.45, fail 0.25."
+result = "pass"
+
+[[checks]]
+name = "Solved pixels with a flat weight"
+value = "0.730 (reference 0.856)"
+note = "reduce/20210320/s1/qa.json, set wavecal1, check flat_frac_of_solved: pilot 20210713: reference 0.75. Limits (below): flag 0.6, fail 0.4."
+result = "pass"
+
+[[checks]]
+name = "Hot pixels in the dark, of those delivering light"
+value = "0.038 (reference 0.026)"
+note = "reduce/20210320/s1/qa.json, set wavecal1, check darkhot_hot_frac: pilot 20210713: reference 0.026 of delivering pixels. Limits (above): flag 0.04, fail 0.08."
+result = "pass"
+
+[[checks]]
+name = "Solved pixels left out for a low trigger edge"
+value = "0.029 (reference 0.025)"
+note = "reduce/20210320/s1/qa.json, set wavecal1, check low_edge_frac: pilot 20210713: reference 0.026 of solved pixels. Limits (above): flag 0.05, fail 0.15."
+result = "pass"
+
+[[checks]]
+name = "Pixel populations nested (placed, delivering, solved, used, flat weighted)"
+value = "yes"
+note = "reduce/20210320/s1/qa.json, set wavecal1, check populations_nested: placed, delivering, solved, used, flat weighted: each inside the one before."
+result = "pass"
+
+[[checks]]
+name = "Pixel populations"
+value = "9565 placed, 9489 delivering, 6756 solved, 5934 used, 4934 flat weighted"
+note = "reduce/20210320/s1/qa.json, set wavecal1, metrics; calibration files wavecal1, pixcal1, flat1, darkhot1, a beammap; observations 20210320-06_2. Placed: a working resonator in the beammap (every pixel without a beammap); delivering: placed, and light in the lasers; solved: delivering, with a wavelength solution; used: what bolide's products use; flat weighted: used, with a flat weight. Each inside the one before."
+
+[[checks]]
+name = "Pixels per feedline band (solved of delivering; used)"
+value = "band 0: 578 of 865; 532; band 1: 0 of 0; 0; band 2: 0 of 0; 0; band 3: 0 of 0; 0; band 4: 881 of 1173; 801; band 5: 1017 of 1430; 914; band 6: 1080 of 1541; 982; band 7: 1087 of 1586; 982; band 8: 1098 of 1519; 990; band 9: 1015 of 1375; 733"
+note = "reduce/20210320/s1/qa.json, set wavecal1, metrics, bands: the column bands of the array, 14 columns each, from column 0."
+
+[[checks]]
+name = "Accepted line fits per laser, against the others' median"
+value = "850 nm 1.04 (9957), 950 nm 1.06 (10119), 1100 nm 1.02 (9809), 1250 nm 0.95 (9350), 1375 nm 0.88 (8682)"
+note = "reduce/20210320/s1/qa.json, set wavecal1, metrics, laser_accepted_ratio and laser_accepted_fits: the laser gate's measure (mecana/fixes.py)."
+
+[[checks]]
+name = "Median energy resolving power at each laser"
+value = "850 nm 5.25, 950 nm 4.39, 1100 nm 3.68, 1250 nm 3.48, 1375 nm 3.29"
+note = "reduce/20210320/s1/qa.json, set wavecal1, metrics, median_r_energy, over solved pixels."
+
+[[checks]]
+name = "Dead, hot, and cold pixels in the lasers; hot in the dark"
+value = "8973 dead, 127 hot, 196 cold, 360 hot in the dark (dark threshold 151.1 counts/s)"
+note = "reduce/20210320/s1/qa.json, set wavecal1, metrics: pixcal and darkhot."
+
+[[checks]]
+name = "Run state"
+value = "bolide exit 0, command exit 0; goes to the search; QA pass"
+note = "reduce/20210320/s1/fixes.toml [run] and [qa], written by mecana/run.py: bolide's exit, the command's, why it stopped, and whether it may go to the search (after QA passed or flagged, or under a recorded override of a failed QA)."
+
+[[checks]]
+name = "Plate scale, north, and handedness"
+value = "plate scale 10.4 mas/px (not measured); north -37.3 deg (not measured, borrowed from observing run 2021-07); handedness reflection (not tested); CONEX model not measured; observing run 2021-03"
+note = "reduce/20210320/s1/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional), conditional or not measured (then bolide's default), and from which run north is borrowed. North is bolide's device orientation."
+
+[[checks]]
+name = "Plate scale in the products' WCS"
+value = "10.400 mas/px"
+note = "g20210320-06_drizzle.fits, SCI header: the scale the products were made with, to compare with the row above."
+
+[[checks]]
+name = "Star reference of the WCS"
+value = "provisional for this target (+- 1 px) (wcs_HD_117902)"
+note = "reduce/20210320/s1/fixes.toml [geometry] targets, from campaign/wcscal.toml: measured on this target's data, borrowed from another target's acquisition, or the array centre."
+
+[[checks]]
+name = "Star against the rotation centre, 20210320-06_2"
+value = "not measured"
+note = "starref.csv: no spot cross or core found"
+
+[[checks]]
+name = "Band that reached MEC"
+value = "not recorded in the archive (no pickoff record): the products assume light across 900 to 1400 nm; 519 s with no pickoff record"
+note = "reduce/20210320/s1/fixes.toml [bands] outputs for the products shown (g20210320-06_drizzle, g20210320-06_ssd, g20210320-06_ssd_binfree), from the CHARIS pickoff record and the laser gate (mec-arv, mec-x91)."
+
+[[checks]]
+name = "Data fixes the run applied"
+value = "mec-8e2 (raw data binney can read), mec-9gn (observations, second by second), mec-7rg (target positions at the epoch), mec-by2 (dither logs and stare dwells), mec-1bs (laser sequences), mec-u09 (darks (optional)), mec-btt (beammap the readout loaded, and pixels the campaign excludes), mec-ehk (board clock corrections), mec-l66 (live boards and packet loss), mec-ga2 (WCS: the observing run's geometry and the star's reference), mec-cz3 (paths and the Parquet cache), mec-82c (slow dither moves not checked frame by frame), mec-ds8 (bolide attachmeta on the draft), mec-ga2 (sky frame products: can the WCS place the star), outputs (standard products), mec-arv (light reaching MEC (CHARIS pickoff)), mec-e80 (settings and links), mec-1no (calibrations as bolide resolves them)"
+note = "reduce/20210320/s1/fixes.toml, written by mecana/run.py. Its flags for this target, by the layer's label (mecana/run.py FLAG_LABELS): star may be off the array (20210320-06); wavecal over 2 h away (20210320-06_1, 20210320-06_2); dark from another state, same readout; detector pixels excluded; plate scale not the run's own; north not the run's own; handedness not established; CONEX model not the run's own; star reference provisional, not measured; setup pieces left out (20210320-06_1); 2 more flags: see the run's record."
