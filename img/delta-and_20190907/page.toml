@@ -6,7 +6,7 @@ summary = "The 5 x 5 dither at ND2.5 (25 dwells of 59 s, reconstructed from the 
 caveats = [
     "The star reference is provisional. The star is behind an occulter, and its position is the centre of the occulter's hole in the stacked frames, good to about 3 px (about 30 mas) (mec-pub).",
     "North at this epoch is borrowed from the 2020-10 run, and the handedness of the detector's map to the sky is untested, so no sky position angle is given.",
-    "Earlier products of this night for Delta And (runs p2, r1, and r2) were centred on a compact source about 30 px from the star, not on the star. They are withdrawn; this page replaces them.",
+    "Earlier products of this night for Delta And (runs p2, r1, and r2) were centred on a compact source about 30 px from the star, not on the star. They are withdrawn; this page replaces them. The source belongs to the coronagraph: on 2019-12-12 it is there with the solid occulter in, at another angle on the sky, and gone minutes later with another coronagraph.",
 ]
 notices = [
     "This run failed: its calibration QA fails. The checks that fail: Pixels the wavecal solved, of those delivering light; Median energy resolving power at 1100 nm; Pixels the products use, of those delivering light. Its products are shown for diagnosis, not for science.",
@@ -175,7 +175,7 @@ note = "reduce/20190907/r3/fixes.toml [run] and [qa], written by mecana/run.py: 
 [[checks]]
 name = "Plate scale, north, and handedness"
 value = "plate scale 10.4 mas/px (not measured); north -39.4 deg (not measured, borrowed from observing run 2020-10); handedness reflection (not tested); CONEX model adopted; observing run 2019-09"
-note = "reduce/20190907/r3/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional), conditional or not measured (then bolide's default), and from which run north is borrowed. North is bolide's device orientation."
+note = "reduce/20190907/r3/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional) or the one common to the runs of 2019 to 2022, from binaries that Gaia and speckle measure; else bolide's default, and north borrowed from the run named. One scale and one north leave up to 1.2% in separation and 0.7 deg in PA. North is bolide's device orientation."
 
 [[checks]]
 name = "Plate scale in the products' WCS"
