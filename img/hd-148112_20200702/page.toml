@@ -2,7 +2,7 @@ target = "HD 148112"
 night = "20200702"
 status = "reduced"
 verdict = ""
-summary = "The bright A star Omega Herculis behind a coronagraph during a test of speckle nulling, 11 minutes on disk. The compact source at the upper right edge, 0.8 arcsec from the star at position angle 310 degrees, is its known companion BU 625 B, where its motion since 2000 puts it."
+summary = "The bright A star Omega Herculis behind a coronagraph during a test of speckle nulling, 11 minutes on disk. The compact source at the upper right edge, 0.8 arcsec from the star at position angle 307 degrees, is its known companion BU 625 B, close to where its motion since 2000 puts it."
 caveats = [
     "The deformable mirror was being driven to cancel speckles while these data were taken, so the halo changes on purpose.",
     "The companion sits on the edge of the array, which cuts off part of its light: its separation reads a few percent short.",
