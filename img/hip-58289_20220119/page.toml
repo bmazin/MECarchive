@@ -2,7 +2,7 @@ target = "HIP 58289"
 night = "20220119"
 status = "reduced"
 verdict = ""
-summary = "One wide dither through ND0.5 with no mask and the satellite spots on (125 s in settled dwells), in y + J. The field turned 1 deg. No companion search has been run."
+summary = "One wide dither through ND0.5 with no mask and the satellite spots on (125 s in settled dwells), in y + J. The field turned 1 deg. Companion searches with ADI and with reference stars (December 2026) found no new source."
 caveats = [
     "The star reference is provisional (+- 2.1 px): the core on the stack of the dither's frames. The wide dither takes the star off the array's live pixels in most dwells, and the two that show it put it 2.1 px away.",
     "This target is calibrated by the night's second laser sequence, whose 1250 and 1375 nm lines were taken through another filter after a 67 minute gap and drift from the others by 1.2% and 2.1%: labels past 1100 nm are less sure, so use the band integrated images only.",
@@ -163,7 +163,7 @@ note = "reduce/20220119/s2/fixes.toml [run] and [qa], written by mecana/run.py: 
 [[checks]]
 name = "Plate scale, north, and handedness"
 value = "plate scale 10.4 mas/px (not measured); north -38.67 deg (not measured, borrowed from observing run 2022-04); handedness reflection (established); CONEX model not measured; observing run 2022-01"
-note = "reduce/20220119/s2/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional), conditional or not measured (then bolide's default), and from which run north is borrowed. North is bolide's device orientation."
+note = "reduce/20220119/s2/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional) or the one common to the runs of 2019 to 2022, from binaries that Gaia and speckle measure; else bolide's default, and north borrowed from the run named. One scale and one north leave up to 1.2% in separation and 0.7 deg in PA. North is bolide's device orientation."
 
 [[checks]]
 name = "Plate scale in the products' WCS"

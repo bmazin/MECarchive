@@ -2,7 +2,7 @@ target = "HIP 52409"
 night = "20220120"
 status = "reduced"
 verdict = ""
-summary = "Two dithers behind the 113 mas occulter with the 50 nm satellite spots on (about 2,340 s in settled dwells), in y. The field turned 24 deg. No companion search has been run."
+summary = "Two dithers behind the 113 mas occulter with the 50 nm satellite spots on (about 2,340 s in settled dwells), in y. The field turned 24 deg. Companion searches with ADI and with reference stars (December 2026) found no new source."
 caveats = [
     "The second dither's star reference is provisional (+- 1 px): its own spot cross over all 36 dwells, measured to 0.50 px, at the measured grade's limit; its star moves by up to 1.4 px between blocks of dwells.",
     "Seeing was poor: the monitor gave medians of 1.05 to 1.07 arcsec during this target's dithers, and the wind was about 13 meters per second.",
@@ -196,7 +196,7 @@ note = "reduce/20220120/s2/fixes.toml [run] and [qa], written by mecana/run.py: 
 [[checks]]
 name = "Plate scale, north, and handedness"
 value = "plate scale 10.4 mas/px (not measured); north -38.67 deg (not measured, borrowed from observing run 2022-04); handedness reflection (see the run's record); CONEX model not measured; observing run 2022-01"
-note = "reduce/20220120/s2/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional), conditional or not measured (then bolide's default), and from which run north is borrowed. North is bolide's device orientation."
+note = "reduce/20220120/s2/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional) or the one common to the runs of 2019 to 2022, from binaries that Gaia and speckle measure; else bolide's default, and north borrowed from the run named. One scale and one north leave up to 1.2% in separation and 0.7 deg in PA. North is bolide's device orientation."
 
 [[checks]]
 name = "Plate scale in the products' WCS"

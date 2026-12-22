@@ -2,7 +2,7 @@ target = "Kappa And"
 night = "20181220"
 status = "failed"
 verdict = ""
-summary = "One 5 by 5 dither behind the 165 mas Lyot occulter with the satellite spots on (25 dwells of 30 s, 750 s in settled dwells), on the first night of MEC's December 2018 run. The observers noted 0.7 arcsec of seeing from the monitor. The star is bright: its light fills the live field, and the occulter's dark disk is plain near the top edge. The field turned 4.5 deg. The known companion Kappa And b (about 1.0 arcsec, PA about 51 deg) would fall off the live field, under either handedness, so this dither cannot show it. No companion search has been run."
+summary = "One 5 by 5 dither behind the 165 mas Lyot occulter with the satellite spots on (25 dwells of 30 s, 750 s in settled dwells), on the first night of MEC's December 2018 run. The observers noted 0.7 arcsec of seeing from the monitor. The star is bright: its light fills the live field, and the occulter's dark disk is plain near the top edge. The field turned 4.5 deg. The known companion Kappa And b (about 1.0 arcsec, PA about 51 deg) would fall off the live field, under either handedness, so this dither cannot show it. A companion search with ADI (December 2026) found no new source."
 caveats = [
     "The night's lasers lit one line, 1100 nm: the calibration places each pixel's band edges to about 10 to 20%, so only band integrated images over wide bands are made, with no spectral cube or SDI. The run's QA fails on the lasers' resolving power (median R at 1100 nm 2.2 against a limit of 2.5), a gate meant for spectral products; the run is kept under a recorded override.",
     "The star reference is provisional, +- 10 px (about 100 mas): the occulter's hole, which a halo fit further out does not confirm; the products turn about a point that far from the star, which over 4.5 deg of rotation smears a source by under 1 px.",
@@ -179,7 +179,7 @@ note = "reduce/20181220/w3/fixes.toml [run] and [qa], written by mecana/run.py: 
 [[checks]]
 name = "Plate scale, north, and handedness"
 value = "plate scale 10.4 mas/px (not measured); north -39.4 deg (not measured, borrowed from observing run 2020-10); handedness reflection (not tested); CONEX model not measured; observing run 2018-12"
-note = "reduce/20181220/w3/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional), conditional or not measured (then bolide's default), and from which run north is borrowed. North is bolide's device orientation."
+note = "reduce/20181220/w3/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional) or the one common to the runs of 2019 to 2022, from binaries that Gaia and speckle measure; else bolide's default, and north borrowed from the run named. One scale and one north leave up to 1.2% in separation and 0.7 deg in PA. North is bolide's device orientation."
 
 [[checks]]
 name = "Plate scale in the products' WCS"

@@ -2,7 +2,7 @@ target = "MWC 480"
 night = "20181220"
 status = "failed"
 verdict = ""
-summary = "One 5 by 5 dither behind the 113 mas Lyot occulter (25 dwells of 45 s, about 1,130 s in settled dwells), with predictive AO control against the transit's vibration, in about 0.8 arcsec of seeing. The occulter's ring of light is plain in the later dwells. The field turned 22 deg. MWC 480's disk is known from ALMA. No companion search has been run."
+summary = "One 5 by 5 dither behind the 113 mas Lyot occulter (25 dwells of 45 s, about 1,130 s in settled dwells), with predictive AO control against the transit's vibration, in about 0.8 arcsec of seeing. The occulter's ring of light is plain in the later dwells. The field turned 22 deg. MWC 480's disk is known from ALMA. A companion search with ADI (December 2026) found no new source."
 caveats = [
     "The night's lasers lit one line, 1100 nm: the calibration places each pixel's band edges to about 10 to 20%, so only band integrated images over wide bands are made, with no spectral cube or SDI. The run's QA fails on the lasers' resolving power (median R at 1100 nm 2.2 against a limit of 2.5), a gate meant for spectral products; the run is kept under a recorded override.",
     "The star reference is provisional, +- 2.3 px (about 24 mas): the occulter's hole, which the halo outside it confirms to 1.3 to 2.1 px; the products turn about a point that far from the star, which over 22 deg smears a source by up to about 0.9 px.",
@@ -173,7 +173,7 @@ note = "reduce/20181220/w3/fixes.toml [run] and [qa], written by mecana/run.py: 
 [[checks]]
 name = "Plate scale, north, and handedness"
 value = "plate scale 10.4 mas/px (not measured); north -39.4 deg (not measured, borrowed from observing run 2020-10); handedness reflection (not tested); CONEX model not measured; observing run 2018-12"
-note = "reduce/20181220/w3/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional), conditional or not measured (then bolide's default), and from which run north is borrowed. North is bolide's device orientation."
+note = "reduce/20181220/w3/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional) or the one common to the runs of 2019 to 2022, from binaries that Gaia and speckle measure; else bolide's default, and north borrowed from the run named. One scale and one north leave up to 1.2% in separation and 0.7 deg in PA. North is bolide's device orientation."
 
 [[checks]]
 name = "Plate scale in the products' WCS"
@@ -188,7 +188,7 @@ note = "reduce/20181220/w3/fixes.toml [geometry] targets, from campaign/wcscal.t
 [[checks]]
 name = "Star against the rotation centre, 20181220-08_2"
 value = "not measured"
-note = "starref.csv: a core fit (a coronagraph's leak), error 1.74 px, over the 1 px limit"
+note = "starref.csv: the occulter's hole (a diagnostic, never proposed), error 1.74 px, over the 1 px limit"
 
 [[checks]]
 name = "Band that reached MEC"

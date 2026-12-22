@@ -2,7 +2,7 @@ target = "HIP 116069"
 night = "20221006"
 status = "reduced"
 verdict = ""
-summary = "Two stares behind the 92 mas occulter with the 25 nm satellite spots on (about 3,130 s), in y. The field turned 39 deg. Seeing at the monitor was 0.43 arcsec. No companion search has been run."
+summary = "Two stares behind the 92 mas occulter with the 25 nm satellite spots on (about 3,130 s), in y. The field turned 39 deg. Seeing at the monitor was 0.43 arcsec. A companion search with ADI (December 2026) found no new source."
 caveats = [
     "North is borrowed from the 2022-04 observing run (-38.67 deg, adopted there), the handedness is untested for this run, and the plate scale is the 2020 value (10.4 mas/px).",
     "The lasers lit the top of the array (detector rows above about 105) at a fifth to two fifths of the rest, so half of those pixels have no wavelength calibration and are left out: the products are sparse there.",
@@ -161,7 +161,7 @@ note = "reduce/20221006/s2/fixes.toml [run] and [qa], written by mecana/run.py: 
 [[checks]]
 name = "Plate scale, north, and handedness"
 value = "plate scale 10.4 mas/px (not measured); north -38.67 deg (not measured, borrowed from observing run 2022-04); handedness reflection (not tested); CONEX model not measured; observing run 2022-10"
-note = "reduce/20221006/s2/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional), conditional or not measured (then bolide's default), and from which run north is borrowed. North is bolide's device orientation."
+note = "reduce/20221006/s2/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional) or the one common to the runs of 2019 to 2022, from binaries that Gaia and speckle measure; else bolide's default, and north borrowed from the run named. One scale and one north leave up to 1.2% in separation and 0.7 deg in PA. North is bolide's device orientation."
 
 [[checks]]
 name = "Plate scale in the products' WCS"

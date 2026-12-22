@@ -2,7 +2,7 @@ target = "HIP 92161"
 night = "20200729"
 status = "reduced"
 verdict = ""
-summary = "Two dithers and two stares behind the 139 mas occulter through ND1.0, with the satellite spots on (about 2,660 s in settled dwells), in y. The field turned 81 deg. No companion search has been run."
+summary = "Two dithers and two stares behind the 139 mas occulter through ND1.0, with the satellite spots on (about 2,660 s in settled dwells), in y. The field turned 81 deg. Companion searches with ADI and with reference stars (December 2026) found no new source."
 caveats = [
     "The star references are provisional (+- 2.1 and 3 px for the dithers 07 and 09, +- 1 px for the stares 08 and 10): the measurement in the star's frame finds the satellite spot cross in each dither, but the star moves by 4.1 and 6.0 px between blocks of its dwells, and half of that motion is the stated error; each stare's cross is fitted by hand on one opposite pair of spots.",
     "Calibrated by the evening laser sequence, which lies across a readout change (5 to 8% rms per pixel where measured on other nights; the run's QA flags it): use the band integrated images only.",
@@ -263,7 +263,7 @@ note = "reduce/20200729/s2/fixes.toml [run] and [qa], written by mecana/run.py: 
 [[checks]]
 name = "Plate scale, north, and handedness"
 value = "plate scale 10.4 mas/px (not measured); north -39.4 deg (not measured, borrowed from observing run 2020-10); handedness reflection (not tested); CONEX model not measured; observing run 2020-07"
-note = "reduce/20200729/s2/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional), conditional or not measured (then bolide's default), and from which run north is borrowed. North is bolide's device orientation."
+note = "reduce/20200729/s2/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional) or the one common to the runs of 2019 to 2022, from binaries that Gaia and speckle measure; else bolide's default, and north borrowed from the run named. One scale and one north leave up to 1.2% in separation and 0.7 deg in PA. North is bolide's device orientation."
 
 [[checks]]
 name = "Plate scale in the products' WCS"

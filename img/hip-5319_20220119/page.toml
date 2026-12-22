@@ -2,7 +2,7 @@ target = "HIP 5319"
 night = "20220119"
 status = "reduced"
 verdict = ""
-summary = "One dither behind the 113 mas occulter with the satellite spots on (735 s in settled dwells), in y + J. The field turned 4 deg. No companion search has been run."
+summary = "One dither behind the 113 mas occulter with the satellite spots on (735 s in settled dwells), in y + J. The field turned 4 deg. A companion search with ADI (December 2026) found no new source."
 caveats = [
     "The run's QA flags the wavecal: about 40% of the delivering pixels have a wavelength calibration.",
     "367 pixels whose wavelength calibration closes poorly at 1100 nm in the night's second laser sequence are left out of every product of the night.",
@@ -161,7 +161,7 @@ note = "reduce/20220119/s2/fixes.toml [run] and [qa], written by mecana/run.py: 
 [[checks]]
 name = "Plate scale, north, and handedness"
 value = "plate scale 10.4 mas/px (not measured); north -38.67 deg (not measured, borrowed from observing run 2022-04); handedness reflection (established); CONEX model not measured; observing run 2022-01"
-note = "reduce/20220119/s2/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional), conditional or not measured (then bolide's default), and from which run north is borrowed. North is bolide's device orientation."
+note = "reduce/20220119/s2/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional) or the one common to the runs of 2019 to 2022, from binaries that Gaia and speckle measure; else bolide's default, and north borrowed from the run named. One scale and one north leave up to 1.2% in separation and 0.7 deg in PA. North is bolide's device orientation."
 
 [[checks]]
 name = "Plate scale in the products' WCS"

@@ -2,7 +2,7 @@ target = "HR 8799"
 night = "20200729"
 status = "reduced"
 verdict = ""
-summary = "Dithers and stares behind the occulter with the filter open and the satellite spots on (about 7,080 s in settled dwells), in y, through transit. The field turned 177 deg. No companion search has been run."
+summary = "Dithers and stares behind the occulter with the filter open and the satellite spots on (about 7,080 s in settled dwells), in y, through transit. The field turned 177 deg. Companion searches with ADI and with reference stars (December 2026) found no new source."
 caveats = [
     "The star references are provisional (+- 2.1 and 2.5 px for the dithers 15 and 19, +- 1 to 1.1 px for the stares): the measurement in the star's frame finds the satellite spot cross in each dither, but the star moves by 4.1 and 4.9 px between blocks of its dwells, and half of that motion is the stated error; each stare's cross is fitted by hand, for 17 and 18 on two spots only, because the other two fall off the array there.",
     "The AO was switched off and retuned between 17 and 18, and the log says the correction was much better after; it ran with a new response matrix all through this target.",
@@ -115,28 +115,28 @@ north_up = true
 [[figures]]
 slot = "20200729-16_drizzle"
 file = "20200729-16_drizzle.png"
-caption = "g20200729-16_drizzle.fits, SCI, photon/s. Centred at x = 171.8, y = 85.3 (0 based): the rotation centre, where the run's WCS places the target (star reference: provisional for 8 of its 8 intervals (+- 2.5 px at most)); the star against it is a check below. The star as measured on this drizzle lies at x = 171.1, y = 86.8, 1.7 px from the centre: provisional: the satellite spot centre (one pair, provisional; ± 1.08 px: the pairs' spread 0.40 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night; the spots are not localized along the radius."
+caption = "g20200729-16_drizzle.fits, SCI, photon/s. Centred at x = 171.8, y = 85.3 (0 based): the rotation centre, where the run's WCS places the target (star reference: provisional for 8 of its 8 intervals (+- 2.5 px at most)); the star against it is a check below. The star as measured on this drizzle lies at x = 171.1, y = 86.8, 1.7 px from the centre: provisional: the satellite spot centre (one pair, provisional; ± 1.24 px: the pairs' spread 0.73 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night; the spots are not localized along the radius."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20200729-16_ssd_ic"
 file = "20200729-16_ssd_ic.png"
-caption = "g20200729-16_ssd.fits, IC, binned, photon/s. Centred at x = 171.8, y = 85.3 (0 based): the rotation centre, where the run's WCS places the target (star reference: provisional for 8 of its 8 intervals (+- 2.5 px at most)); the star against it is a check below. The star as measured on g20200729-16_drizzle.fits lies at x = 171.1, y = 86.8, 1.7 px from the centre: provisional: the satellite spot centre (one pair, provisional; ± 1.08 px: the pairs' spread 0.40 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night; the spots are not localized along the radius."
+caption = "g20200729-16_ssd.fits, IC, binned, photon/s. Centred at x = 171.8, y = 85.3 (0 based): the rotation centre, where the run's WCS places the target (star reference: provisional for 8 of its 8 intervals (+- 2.5 px at most)); the star against it is a check below. The star as measured on g20200729-16_drizzle.fits lies at x = 171.1, y = 86.8, 1.7 px from the centre: provisional: the satellite spot centre (one pair, provisional; ± 1.24 px: the pairs' spread 0.73 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night; the spots are not localized along the radius."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20200729-16_ssd_is"
 file = "20200729-16_ssd_is.png"
-caption = "g20200729-16_ssd.fits, IS, binned, photon/s. Centred at x = 171.8, y = 85.3 (0 based): the rotation centre, where the run's WCS places the target (star reference: provisional for 8 of its 8 intervals (+- 2.5 px at most)); the star against it is a check below. The star as measured on g20200729-16_drizzle.fits lies at x = 171.1, y = 86.8, 1.7 px from the centre: provisional: the satellite spot centre (one pair, provisional; ± 1.08 px: the pairs' spread 0.40 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night; the spots are not localized along the radius."
+caption = "g20200729-16_ssd.fits, IS, binned, photon/s. Centred at x = 171.8, y = 85.3 (0 based): the rotation centre, where the run's WCS places the target (star reference: provisional for 8 of its 8 intervals (+- 2.5 px at most)); the star against it is a check below. The star as measured on g20200729-16_drizzle.fits lies at x = 171.1, y = 86.8, 1.7 px from the centre: provisional: the satellite spot centre (one pair, provisional; ± 1.24 px: the pairs' spread 0.73 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night; the spots are not localized along the radius."
 field_mas = 2007.2
 north_up = true
 
 [[figures]]
 slot = "20200729-16_ssd_ic_ir"
 file = "20200729-16_ssd_ic_ir.png"
-caption = "g20200729-16_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred at x = 171.8, y = 85.3 (0 based): the rotation centre, where the run's WCS places the target (star reference: provisional for 8 of its 8 intervals (+- 2.5 px at most)); the star against it is a check below. The star as measured on g20200729-16_drizzle.fits lies at x = 171.1, y = 86.8, 1.7 px from the centre: provisional: the satellite spot centre (one pair, provisional; ± 1.08 px: the pairs' spread 0.40 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night; the spots are not localized along the radius."
+caption = "g20200729-16_ssd_binfree.fits, IC + IR, binfree, photon/s. IR alone is not shown: bolide's binfree fit fixes Is and the sum IC + IR, not their split (mec-f8k). Centred at x = 171.8, y = 85.3 (0 based): the rotation centre, where the run's WCS places the target (star reference: provisional for 8 of its 8 intervals (+- 2.5 px at most)); the star against it is a check below. The star as measured on g20200729-16_drizzle.fits lies at x = 171.1, y = 86.8, 1.7 px from the centre: provisional: the satellite spot centre (one pair, provisional; ± 1.24 px: the pairs' spread 0.73 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night; the spots are not localized along the radius."
 field_mas = 2007.2
 north_up = true
 
@@ -430,7 +430,7 @@ note = "reduce/20200729/s2/fixes.toml [run] and [qa], written by mecana/run.py: 
 [[checks]]
 name = "Plate scale, north, and handedness"
 value = "plate scale 10.4 mas/px (not measured); north -39.4 deg (not measured, borrowed from observing run 2020-10); handedness reflection (not tested); CONEX model not measured; observing run 2020-07"
-note = "reduce/20200729/s2/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional), conditional or not measured (then bolide's default), and from which run north is borrowed. North is bolide's device orientation."
+note = "reduce/20200729/s2/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional) or the one common to the runs of 2019 to 2022, from binaries that Gaia and speckle measure; else bolide's default, and north borrowed from the run named. One scale and one north leave up to 1.2% in separation and 0.7 deg in PA. North is bolide's device orientation."
 
 [[checks]]
 name = "Plate scale in the products' WCS"

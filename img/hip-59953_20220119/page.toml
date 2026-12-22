@@ -2,7 +2,7 @@ target = "HIP 59953"
 night = "20220119"
 status = "reduced"
 verdict = ""
-summary = "Three dithers behind the 113 mas occulter with the satellite spots on (about 1,930 s in settled dwells), in y by the log, though the CHARIS pickoff passed MEC light short of 1350 nm (y + J) during the first and short of 1120 nm during the others. The first stopped almost at once; during the second the readout dashboard crashed, and its data have a 3.6 minute gap. The field turned 19 deg. No companion search has been run."
+summary = "Three dithers behind the 113 mas occulter with the satellite spots on (about 1,930 s in settled dwells), in y by the log, though the CHARIS pickoff passed MEC light short of 1350 nm (y + J) during the first and short of 1120 nm during the others. The first stopped almost at once; during the second the readout dashboard crashed, and its data have a 3.6 minute gap. The field turned 19 deg. Companion searches with ADI and with reference stars (December 2026) found no new source."
 caveats = [
     "The star references are provisional (+- 2.0 to 2.9 px): the measurement in the star's frame finds no satellite spot cross, so each is the occulter's hole; the three holes agree to 1.1 px.",
     "This target is calibrated by the night's second laser sequence, whose 1250 and 1375 nm lines were taken through another filter after a 67 minute gap and drift from the others by 1.2% and 2.1%: labels past 1100 nm are less sure, so use the band integrated images only.",
@@ -234,7 +234,7 @@ note = "reduce/20220119/s2/fixes.toml [run] and [qa], written by mecana/run.py: 
 [[checks]]
 name = "Plate scale, north, and handedness"
 value = "plate scale 10.4 mas/px (not measured); north -38.67 deg (not measured, borrowed from observing run 2022-04); handedness reflection (established); CONEX model not measured; observing run 2022-01"
-note = "reduce/20220119/s2/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional), conditional or not measured (then bolide's default), and from which run north is borrowed. North is bolide's device orientation."
+note = "reduce/20220119/s2/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional) or the one common to the runs of 2019 to 2022, from binaries that Gaia and speckle measure; else bolide's default, and north borrowed from the run named. One scale and one north leave up to 1.2% in separation and 0.7 deg in PA. North is bolide's device orientation."
 
 [[checks]]
 name = "Plate scale in the products' WCS"
