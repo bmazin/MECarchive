@@ -2,9 +2,9 @@ target = "HIP 12843"
 night = "20221006"
 status = "reduced"
 verdict = ""
-summary = "A 90 s stare behind the 139 mas occulter, then 725 s behind the 92 mas occulter, both through ND0.5 with the 25 nm satellite spots on, in y. The field turned 5 deg over the second. Seeing at the monitor was 0.4 arcsec. Both show a compact source at 204 +- 10 mas, PA 319 +- 3 deg, 7.2 +- 0.7 mag fainter than the star in the y band, a companion candidate. Gaia DR4's orbit of the star, which is independent of this image, places an unseen companion of about 0.15 solar masses at 191 +- 10 mas, PA 321 +- 1 deg on this night. The source's light is that of an M dwarf of about 0.12 solar masses at the star's distance (14.3 pc). No published image of a companion was found."
+summary = "A 90 s stare behind the 139 mas occulter, then 725 s behind the 92 mas occulter, both through ND0.5 with the 25 nm satellite spots on, in y. The field turned 5 deg over the second. Seeing at the monitor was 0.4 arcsec. Both show a compact source at 204 +- 10 mas, PA 319 +- 3 deg, 7.2 +- 0.7 mag fainter than the star in the y band, a companion candidate. The star's own motion, measured by Hipparcos and Gaia and independent of this image, gives an orbit of 1,544 +- 2 days around an unseen companion of about 0.14 solar masses, which it places at 197 +- 5 mas, PA 319.8 +- 0.3 deg on this night. The source's light is that of an M dwarf of about 0.12 solar masses at the star's distance (14.3 pc). No published image of a companion was found."
 caveats = [
-    "One epoch only: orbital motion has not been shown, so it is a candidate and not a confirmed companion. The star has an old spectroscopic orbit of 958 days, which disagrees with Gaia DR4's period of 1507 +- 25 days; Gaia used no velocities. The mass from light is a rough estimate for a main sequence star.",
+    "One epoch only: orbital motion has not been shown, so it is a candidate and not a confirmed companion. A spectroscopic orbit of 958 days published in 1976 disagrees with this one, but a 1987 study found it not significant, and its velocities fit the new orbit. The companion's mass from the orbit assumes a star of 1.25 +- 0.1 solar masses. The mass from light is a rough estimate for a main sequence star.",
     "Few working pixels lie under the source, so its brightness is uncertain by 0.7 mag.",
     "The source's position is on the plate scale and north adopted on 2026-12-22 (10.68 mas/px, -39.3 deg). The sky images on this page were made with earlier values (10.4 mas/px, -38.67 deg): separations read off them are 2.7% too small.",
     "The first stare's star reference is provisional (+- 2 px): too short to measure, it takes the position measured on the second stare, which is behind another occulter.",
@@ -92,6 +92,12 @@ caption = "g20221006-16_drizzlemovie.mp4, as bolide renders it."
 slot = "20221006-17_movie"
 file = "20221006-17_drizzle_movie.mp4"
 caption = "g20221006-17_drizzlemovie.mp4, as bolide renders it."
+
+[[figures]]
+slot = "orbit"
+file = "orbit.png"
+caption = "The companion's orbit about the star, from Hipparcos and Gaia DR4 alone (60 draws from the fit; dots mark dates), and the position MEC measured, which was not used in the fit. Left: on the sky, north up and east left. Right: separation against time."
+authored = true
 
 [[checks]]
 name = "Compact source"
