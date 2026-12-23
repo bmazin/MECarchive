@@ -2,7 +2,7 @@ target = "HIP 38514"
 night = "20220222"
 status = "reduced"
 verdict = ""
-summary = "Two exposures of this K5 star, which Hipparcos and Gaia show to be accelerating: 375 s behind the 113 mas occulter and 125 s with the star bare through a neutral density filter. Both show a compact source at 607 +- 13 mas, PA 75 +- 2 deg, 3.6 +- 0.3 mag fainter than the star in the y band. It turns with the sky over 21 deg of field rotation, so it is light from the sky and not from the instrument. No companion of this star was found in the literature. It is a companion candidate: at the star's distance (54.6 pc) its light is that of an M dwarf of about 0.3 solar masses."
+summary = "Two exposures of this K5 star, which Hipparcos and Gaia show to be accelerating: 375 s behind the 113 mas occulter and 125 s with the star bare through a neutral density filter. Both show a compact source at 598 +- 7 mas, PA 76 +- 1 deg, 3.6 +- 0.3 mag fainter than the star in the y band. It turns with the sky over 21 deg of field rotation, so it is light from the sky and not from the instrument. No companion of this star was found in the literature. It is a companion candidate: at the star's distance (54.6 pc) its light is that of an M dwarf of about 0.3 solar masses."
 caveats = [
     "One epoch only: that the source moves with the star has not been shown, so it is a candidate and not a confirmed companion. The mass is a rough estimate from its light alone, for a main sequence star at the star's distance.",
     "The position is on the plate scale and north adopted on 2026-12-22 (10.68 mas/px, -39.3 deg). The drizzled and SSD images on this page were made with earlier values (10.4 mas/px, -38.67 deg): separations read off them are 2.7% too small.",
@@ -97,8 +97,8 @@ authored = true
 
 [[checks]]
 name = "Compact source"
-value = "607 +- 13 mas, PA 75.3 +- 1.6 deg (2022.15)"
-note = "3.56 +- 0.29 mag fainter in y, from the satellite spots. Its angle on the detector follows the field's rotation with a slope of -0.99 +- 0.04 (sky: -1, instrument: 0). Nothing lies at its detector offset from the night's other stars."
+value = "598 +- 7 mas, PA 75.7 +- 1.1 deg (2022.15)"
+note = "Measured mostly from the star's own core, in the exposure without the occulter. 3.56 +- 0.29 mag fainter in y, from the satellite spots. Its angle on the detector follows the field's rotation with a slope of -0.99 +- 0.04 (sky: -1, instrument: 0). Nothing lies at its detector offset from the night's other stars."
 authored = true
 
 [[checks]]
