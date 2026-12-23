@@ -53,7 +53,7 @@ img, svg, video { display: block; }
 .group .head p { font-size: 1.05rem; color: var(--soft); }
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 2.2rem 1.6rem; }
 .card a { display: block; text-decoration: none; line-height: 1.35; }
-.card strong { font-size: 1.15rem; font-weight: 700; }
+.card strong { font-size: 1.15rem; font-weight: 700; overflow-wrap: anywhere; }
 .card .aka, .card .nights { color: var(--soft); }
 .card .found, .card .is, .card .nights, .card .poor, .card .tag { display: block; font-size: 0.95rem; }
 .card .found, .card .is { margin-top: 0.15rem; }
@@ -66,8 +66,7 @@ img, svg, video { display: block; }
 .window.blank { display: grid; place-items: center; color: #fff; font-size: 0.9rem; padding: 1rem; text-align: center; }
 
 /* the new companions hang from the lit band into the page */
-.g-new.count { font-family: var(--sans); min-height: 1.5em; }
-.group { padding-top: 0; margin-top: -8rem; }
+.g-new.group { padding-top: 0; margin-top: -8rem; }
 .g-new .head { display: none; }
 .g-new .cards { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.6rem 1.2rem; }
 .g-new .card strong { font-size: 1.45rem; font-stretch: 85%; display: block; line-height: 1.1; }
