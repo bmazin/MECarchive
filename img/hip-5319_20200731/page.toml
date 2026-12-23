@@ -19,6 +19,14 @@ links = [
 notices = []
 
 [[figures]]
+slot = "adi"
+file = "adi.png"
+caption = "The star subtracted by angular differential imaging (ADI): the median of 61 frames (430 s, labeled 950 to 1350 nm) is taken from each, and the rest are turned north up and combined. The field turned 6.5 deg. The ring marks the companion HIP 5319 B where its light peaks, 321 mas from the star at PA 21 deg, in a field whose star is placed to 1.5 px (16 mas). The faint spots at about 0.43 arcsec are what is left of the satellite spots. Smoothed by 1 px; gray has no data."
+field_mas = 1804.9
+north_up = true
+authored = true
+
+[[figures]]
 slot = "20200731-19_drizzle"
 file = "20200731-19_drizzle.png"
 caption = "g20200731-19_drizzle.fits, SCI, photon/s. Centred at x = 127.7, y = 69.2 (0 based): the rotation centre, where the run's WCS places the target (star reference: borrowed from HD_1160); the star against it is a check below. The star as measured on this drizzle lies at x = 128.4, y = 71.1, 2.0 px from the centre: provisional: the satellite spot centre (one pair, provisional; ± 1.08 px: the pairs' spread 0.40 px and a floor of 1 px from the pilots' comparisons, not a calibrated one sigma); provisional because no spot grid was established independently for the night."
