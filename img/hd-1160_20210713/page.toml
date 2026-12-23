@@ -2,7 +2,7 @@ target = "HD 1160"
 night = "20210713"
 status = "reduced"
 verdict = ""
-summary = "One dither in twilight. MEC received only the y band (the CHARIS pickoff was a 1.12 um long pass). The known companion HD 1160 B (about 793 mas, PA 244 deg) falls at the edge of the dithered field, covered by 3 to 5 of 19 frames, and is not seen. The star served as the RDI reference for HD 984, observed 10 min later. No blind companion search has been run."
+summary = "One dither in twilight. MEC received only the y band (the CHARIS pickoff was a 1.12 um long pass). The known companion HD 1160 B (about 793 mas, PA 244 deg) falls at the edge of the dithered field, covered by 3 to 5 of 19 frames. The pilot did not see it. With the star subtracted by reference stars, a weak compact source lies about 25 mas from its predicted place, in the 3 or 4 frames (about 50 s) that cover it; to be vetted. The star served as the RDI reference for HD 984, observed 10 min later. Companion searches with ADI and with reference stars (December 2026) found no new source."
 caveats = [
     "Only the y band reached MEC; spectral bins past 1.12 um hold y light.",
     "The products of run r1 use this observing run's provisional plate scale (10.9 mas/px) and north (-37.3 deg), measured on the source consistent with HD 984 B; the measurements named as the pilot's (run p2 or p4) were made at the 2020 values (10.4 mas/px, -39.40 deg).",
@@ -54,8 +54,16 @@ slot = "movie"
 file = "drizzle_movie.mp4"
 caption = "g20210713-11_drizzlemovie.mp4, as bolide renders it."
 
+[[figures]]
+slot = "rdi"
+file = "rdi.png"
+caption = "The star modeled from frames of other stars of the same observing run (20 principal components) and subtracted; the 19 frames of this star (285 s, labeled 950 to 1400 nm) are then turned north up and combined. Only 3 or 4 of the frames, about 50 s, cover the source, at the edge of the field. The cross marks the star and the ring the source near the predicted place of HD 1160 B. Smoothed by 1 px, with small gaps filled from their neighbors; light below zero is black. Gray has no data: outside the array, dead pixels, and the masked satellite spots. The image is on the plate scale and north adopted on 2026-12-22 (10.68 mas/px, -39.3 deg)."
+field_mas = 1804.9
+north_up = true
+authored = true
+
 [[checks]]
-name = "HD 1160 B"
+name = "HD 1160 B, the pilot's test (run p2)"
 value = "not detected (t about 0 at its predicted position)"
 note = "reduce/20210713/geometry/companions_p2.json: 45 to 70 s of coverage at the field's edge."
 authored = true
@@ -171,7 +179,7 @@ note = "reduce/20210713/r2/fixes.toml [run] and [qa], written by mecana/run.py: 
 [[checks]]
 name = "Plate scale, north, and handedness"
 value = "plate scale 10.9 mas/px (provisional); north -37.3 deg (provisional); handedness reflection (supported by two reductions of one companion); CONEX model adopted; observing run 2021-07"
-note = "reduce/20210713/r2/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional), conditional or not measured (then bolide's default), and from which run north is borrowed. North is bolide's device orientation."
+note = "reduce/20210713/r2/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional) or the one common to the runs of 2019 to 2022, from binaries that Gaia and speckle measure; else bolide's default, and north borrowed from the run named. One scale and one north leave up to 1.2% in separation and 0.7 deg in PA. North is bolide's device orientation."
 
 [[checks]]
 name = "Plate scale in the products' WCS"

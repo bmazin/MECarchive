@@ -5,11 +5,11 @@ verdict = ""
 summary = "One 125 s dither of this F2 star, which Hipparcos and Gaia show to be accelerating. It shows a compact source at 246 +- 12 mas, PA 323 +- 3 deg, 5.9 +- 0.3 mag fainter than the star in the y band. No companion of this star was found in the literature. It is a companion candidate: at the star's distance (54.2 pc) its light is that of an M dwarf of about 0.3 solar masses. Gaia DR4's acceleration of the star points to PA 334, within 11 deg of it."
 caveats = [
     "One epoch only: that the source moves with the star has not been shown, so it is a candidate and not a confirmed companion. The mass is a rough estimate from its light alone, for a main sequence star at the star's distance.",
-    "The position is on the plate scale and north adopted on 2026-12-22 (10.68 mas/px, -39.3 deg). The sky images on this page were made with earlier values (10.4 mas/px, -38.67 deg): separations read off them are 2.7% too small.",
+    "The position is on the plate scale and north adopted on 2026-12-22 (10.68 mas/px, -39.3 deg). The drizzled and SSD images on this page were made with earlier values (10.4 mas/px, -38.67 deg): separations read off them are 2.7% too small.",
 ]
 run = "reduce/20220222/s1, a run of the layer drafted from the archive by mecana/run.py (config.toml, fixes.toml, commits.txt, and qa.json there)"
 commit = "bolide 5524ea9, binney 13a75dd"
-thumbnail = "drizzle.png"
+thumbnail = "rdi.png"
 links = [
     { label = "Wavecal summary", file = "wavecal2_summary.pdf" },
     { label = "Pixel masks (pixcal)", file = "pixcal2.pdf" },
@@ -53,6 +53,22 @@ north_up = true
 slot = "movie"
 file = "drizzle_movie.mp4"
 caption = "g20220222-18_drizzlemovie.mp4, as bolide renders it."
+
+[[figures]]
+slot = "rdi"
+file = "rdi.png"
+caption = "The star modeled from frames of other stars of the same observing run (20 principal components) and subtracted; the 25 frames of this star (125 s, labeled 950 to 1400 nm) are then turned north up and combined. The cross marks the star and the ring the companion candidate. Smoothed by 1 px, with small gaps filled from their neighbors; light below zero is black. Gray has no data: outside the array, dead pixels, and the masked satellite spots. The image is on the plate scale and north adopted on 2026-12-22 (10.68 mas/px, -39.3 deg)."
+field_mas = 1206.8
+north_up = true
+authored = true
+
+[[figures]]
+slot = "adi"
+file = "adi.png"
+caption = "The star subtracted by angular differential imaging (ADI): the median of 25 frames (125 s, labeled 950 to 1120 nm) is taken from each, and the rest are turned north up and combined. The field turned 1.7 deg, which moved the companion by about 0.7 px against the star's light. That is too little for ADI, which takes most or all of a companion away with the star. It is not seen here; the image from reference star subtraction shows it. ADI also removes part of a companion's own light, so its brightness is not read from this image. The cross marks the star and the ring the companion candidate's place. Smoothed by 1 px, with small gaps filled from their neighbors; light below zero is black. Gray has no data: outside the array, dead pixels, and the masked satellite spots. The image is on the plate scale and north adopted on 2026-12-22 (10.68 mas/px, -39.3 deg)."
+field_mas = 1206.8
+north_up = true
+authored = true
 
 [[checks]]
 name = "Compact source"

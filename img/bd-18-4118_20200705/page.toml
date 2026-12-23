@@ -150,6 +150,14 @@ slot = "20200705-08_movie"
 file = "20200705-08_drizzle_movie.mp4"
 caption = "g20200705-08_drizzlemovie.mp4, as bolide renders it."
 
+[[figures]]
+slot = "adi"
+file = "adi.png"
+caption = "The star subtracted by angular differential imaging (ADI): the median of 68 frames (407 s, labeled 950 to 1350 nm) is taken from each, and the rest are turned north up and combined. The field turned 4.8 deg, which moved the companion by about 2.9 px against the star's light. What ADI leaves of the companion is split in two; the drizzled images show it whole. ADI also removes part of a companion's own light, so its brightness is not read from this image. The cross marks the star and the ring the known companion HDS 2209 B. Smoothed by 1 px, with small gaps filled from their neighbors; light below zero is black. Gray has no data: outside the array, dead pixels, and the masked satellite spots. The image is on the plate scale and north adopted on 2026-12-22 (10.68 mas/px, -39.3 deg)."
+field_mas = 1206.8
+north_up = true
+authored = true
+
 [[checks]]
 name = "Calibration QA, the run's verdict"
 value = "flag"
@@ -255,7 +263,7 @@ note = "reduce/20200705/s1/fixes.toml [run] and [qa], written by mecana/run.py: 
 [[checks]]
 name = "Plate scale, north, and handedness"
 value = "plate scale 10.4 mas/px (not measured); north -39.4 deg (not measured, borrowed from observing run 2020-10); handedness reflection (not tested); CONEX model not measured; observing run 2020-06"
-note = "reduce/20200705/s1/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional), conditional or not measured (then bolide's default), and from which run north is borrowed. North is bolide's device orientation."
+note = "reduce/20200705/s1/fixes.toml [geometry], from campaign/geometry.toml: the status says whether a value is the run's own (adopted, or provisional) or the one common to the runs of 2019 to 2022, from binaries that Gaia and speckle measure; else bolide's default, and north borrowed from the run named. One scale and one north leave up to 1.2% in separation and 0.7 deg in PA. North is bolide's device orientation."
 
 [[checks]]
 name = "Plate scale in the products' WCS"

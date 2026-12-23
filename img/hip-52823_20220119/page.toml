@@ -2,7 +2,7 @@ target = "HIP 52823"
 night = "20220119"
 status = "reduced"
 verdict = ""
-summary = "The calibration binary STT 229 AB: a dither through ND1.0 with no mask and the satellite spots on (810 s in settled dwells), in y + J, and a short one with brighter spots that stopped after 10 of its 25 steps (49 s). The field turned 9 deg. Companion searches with ADI and with reference stars (December 2026) found no new source."
+summary = "The calibration binary STT 229 AB: a dither through ND1.0 with no mask and the satellite spots on (810 s in settled dwells), in y + J, and a short one with brighter spots that stopped after 10 of its 25 steps (49 s). The field turned 10 deg over the first and 14 deg from the start to the end. Companion searches with ADI and with reference stars (December 2026) found no new source."
 caveats = [
     "The SSD maps of the short second dither have no values at the two stars' cores. The cause has not been looked into; the cores are slightly saturated.",
     "Both star references are provisional (+- 2.8 px): the first dither's own core (slightly saturated), from 14 of its 81 dwells, which move by 5.6 px; the second takes the first's.",
@@ -14,7 +14,7 @@ caveats = [
 ]
 run = "reduce/20220119/s2, a run of the layer drafted from the archive by mecana/run.py (config.toml, fixes.toml, commits.txt, and qa.json there)"
 commit = "bolide 5524ea9, binney 13a75dd"
-thumbnail = "20220119-18_drizzle.png"
+thumbnail = "adi.png"
 links = [
     { label = "Wavecal summary", file = "wavecal2_summary.pdf" },
     { label = "Pixel masks (pixcal)", file = "pixcal2.pdf" },
@@ -91,6 +91,14 @@ caption = "g20220119-18_drizzlemovie.mp4, as bolide renders it."
 slot = "20220119-19_movie"
 file = "20220119-19_drizzle_movie.mp4"
 caption = "g20220119-19_drizzlemovie.mp4, as bolide renders it."
+
+[[figures]]
+slot = "adi"
+file = "adi.png"
+caption = "The star subtracted by angular differential imaging (ADI): the median of 91 frames (859 s, labeled 950 to 1350 nm) is taken from each, and the rest are turned north up and combined. The field turned 14.1 deg, which moved the companion by about 14.8 px against the star's light. ADI also removes part of a companion's own light, so its brightness is not read from this image. The cross marks the star and the ring the known companion STT 229 B. Smoothed by 1 px, with small gaps filled from their neighbors; light below zero is black. Gray has no data: outside the array, dead pixels, and the masked satellite spots. The image is on the plate scale and north adopted on 2026-12-22 (10.68 mas/px, -39.3 deg)."
+field_mas = 1804.9
+north_up = true
+authored = true
 
 [[checks]]
 name = "Calibration QA, the run's verdict"
