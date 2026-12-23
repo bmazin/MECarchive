@@ -2,7 +2,7 @@ target = "AB Aur"
 night = "20211013"
 status = "reduced"
 verdict = ""
-summary = "Four dithers behind the 113 mas occulter with the satellite spots on (about 4,000 s in settled dwells), y band only (the CHARIS pickoff was a 1.12 um long pass), in good seeing (0.5 to 0.8 arcsec). The star transited, and the field turned 71 deg within the recorded data. The published MEC study of these data (Steiger et al. 2022) found, in the IC-to-IS ratio map of the third dither, a compact source 0.16 arcsec south of the star that matches the known feature f1 of Boccaletti et al. (2020). This reduction's IC-to-IS ratio map of the same dither puts its brightest feature near the occulter at 155 mas, PA 202.5 deg (with north borrowed from another run), close to the published position of 160 mas, PA 204 deg. The inner spirals are not clearly traced in this single dither. No search for AB Aur b or other companions has been run."
+summary = "Four dithers behind the 113 mas occulter with the satellite spots on (about 4,000 s in settled dwells), y band only (the CHARIS pickoff was a 1.12 um long pass), in good seeing (0.5 to 0.8 arcsec). The star transited, and the field turned 71 deg within the recorded data. The published MEC study of these data (Steiger et al. 2022) found, in the IC-to-IS ratio map of the third dither, a compact source 0.16 arcsec south of the star that matches the known feature f1 of Boccaletti et al. (2020). This reduction's IC-to-IS ratio map of the same dither puts its brightest feature near the occulter at 155 mas, PA 202.5 deg (with north borrowed from another run), close to the published position of 160 mas, PA 204 deg. The inner spiral arms are not clear in that dither alone. They show in the first three dithers together, at the same places on the sky while the field turned, and not in the reference star HD 31233. Companion searches with ADI and with reference stars (December 2026) found no new source."
 caveats = [
     "Only the y band reached MEC; spectral bins past 1.12 um hold y light spread by the detector's resolving power.",
     "North is borrowed from the 2021-07 observing run (-37.3 deg, provisional), handedness is untested, and the plate scale is the 2020 value (10.4 mas/px).",
@@ -23,6 +23,20 @@ links = [
 notices = [
     "MEC received only light short of 1120 nm, behind the CHARIS pickoff (20211013-13, 20211013-14, 20211013-15, 20211013-16): wavelength bins beyond it hold shorter light spread there by MEC's resolving power; read no spectrum or SDI past 1120 nm.",
 ]
+
+[[figures]]
+slot = "arms"
+file = "arms.png"
+caption = "The disk's inner spiral arms: the ratio of steady to flickering light (SSD), with its average at each distance from the star taken out, median of three exposures. The satellite spots are masked, and gray has no data. The ring marks the published place of the bright knot f1."
+field_mas = 884.0
+north_up = true
+authored = true
+
+[[figures]]
+slot = "arms_dithers"
+file = "arms_dithers.png"
+caption = "The three exposures one by one, and last, at lower right, the comparison star HD 31233 through the same setup. The arms keep their place while the field turns by about 54 degrees between the first and the third. The comparison star does not show them."
+authored = true
 
 [[figures]]
 slot = "20211013-13_drizzle"

@@ -2,7 +2,7 @@ target = "HD 122742"
 night = "20220419"
 status = "reduced"
 verdict = "a source consistent with GJ 538 B at 72 mas; to be vetted"
-summary = "A source consistent with GJ 538 B is seen 72 mas from the G8 dwarf, at PA 98° (the pilot's measurement, run p1, at 10.4 mas per pixel), against 72 mas and 100° from the visual orbit of Tokovinin et al. (2020), to be vetted: the pair was near conjunction, so B would sit on the second bright Airy ring of the unocculted star behind ND2.5. If the source is B, it supports MEC's handedness and gives north to 1.3°. The log names this target HD 111398; the telescope pointed at HD 122742. No blind companion search has been run."
+summary = "A source consistent with GJ 538 B is seen 72 mas from the G8 dwarf, at PA 98° (the pilot's measurement, run p1, at 10.4 mas per pixel), against 72 mas and 100° from the visual orbit of Tokovinin et al. (2020), to be vetted: the pair was near conjunction, so B would sit on the second bright Airy ring of the unocculted star behind ND2.5. If the source is B, it supports MEC's handedness and gives north to 1.3°. The log names this target HD 111398; the telescope pointed at HD 122742. A companion search with ADI (December 2026) found no new source."
 caveats = [
     "Only y band light reached MEC on this night; the spectral cube shows the instrument's spread of wavelength labels, not a spectrum.",
     "The products of run r1 use this observing run's plate scale (10.67 mas per pixel) and north (-38.67°), measured by the pilot on the night's two binaries if their sources are the known companions; the measurements named as the pilot's (run p1 or p4) were made at bolide's 10.4 mas per pixel and -39.40°.",
@@ -20,6 +20,12 @@ links = [
 notices = [
     "MEC received only light short of 1120 nm, behind the CHARIS pickoff (20220419-03_2, 20220419-04_1): wavelength bins beyond it hold shorter light spread there by MEC's resolving power; read no spectrum or SDI past 1120 nm.",
 ]
+
+[[figures]]
+slot = "companion"
+file = "b_zoom.png"
+caption = "The pilot's figure (run p1): the 57 dwells stacked on A's core in the detector frame (not north up), A's azimuthal median subtracted, 33 x 33 px; red above the median, blue below; the ring marks the fitted source."
+authored = true
 
 [[figures]]
 slot = "drizzle"
@@ -53,12 +59,6 @@ north_up = true
 slot = "movie"
 file = "drizzle_movie.mp4"
 caption = "g20220419-03_drizzlemovie.mp4, as bolide renders it."
-
-[[figures]]
-slot = "companion"
-file = "b_zoom.png"
-caption = "The pilot's figure (run p1): the 57 dwells stacked on A's core in the detector frame (not north up), A's azimuthal median subtracted, 33 x 33 px; red above the median, blue below; the ring marks the fitted source."
-authored = true
 
 [[checks]]
 name = "Source consistent with GJ 538 B (HD 122742 B; the pilot's, run p1)"

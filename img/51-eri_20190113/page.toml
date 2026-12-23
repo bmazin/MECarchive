@@ -2,7 +2,7 @@ target = "51 Eri"
 night = "20190113"
 status = "failed"
 verdict = ""
-summary = "First look at the run's standard products: 2 observations, 295 s. No summary has been written and no companion search has been run."
+summary = "First look at the run's standard products: 2 observations, 295 s. No summary has been written. The survey of December 2026 has since searched it for companions."
 notices = [
     "This run failed: its calibration QA fails; it is kept under a recorded override. The checks that fail: Worst laser line's median bias at the fitted centres (%); Median energy resolving power at 1100 nm. Its products are shown for diagnosis, not for science.",
 ]

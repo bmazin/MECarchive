@@ -1,60 +1,52 @@
-// MEC archive: search, filter, and sort on the master page; the figure dialog on reduction pages.
+// MEC archive: the star search on the front page, and the larger picture on a night's page.
 "use strict";
 
-const list = document.getElementById("targets");
-if (list) {
-  const rows = [...list.querySelectorAll(".target")];
-  const q = document.getElementById("q");
-  const sort = document.getElementById("sort");
-  const count = document.getElementById("count");
+const q = document.getElementById("q");
+if (q) {
+  const groups = [...document.querySelectorAll(".group")];
   const empty = document.getElementById("empty");
+  const count = document.getElementById("count");
   const norm = s => s.toLowerCase().replace(/[^a-z0-9]/g, "");
-  const keys = {
-    order: r => +r.dataset.order,
-    byname: r => +r.dataset.byname,
-    hours: r => -r.dataset.hours,
-    score: r => -r.dataset.score,
-  };
-
-  function update() {
+  const update = () => {
     const term = norm(q.value);
-    const show = document.querySelector('input[name="show"]:checked').value;
-    const key = keys[sort.value];
-    rows.sort((a, b) => key(a) - key(b) || a.dataset.order - b.dataset.order);
-    let n = 0;
-    for (const r of rows) {
-      const st = r.dataset.status;
-      const ok = (!term || r.dataset.search.includes(term)) &&
-        (show === "all" || show === st || (show === "reduced" && (st === "vetted" || st === "failed")));
-      r.hidden = !ok;
-      n += ok;
-      list.insertBefore(r, empty);
+    let total = 0;
+    for (const g of groups) {
+      let n = 0;
+      for (const c of g.querySelectorAll(".card")) {
+        c.hidden = !c.dataset.search.includes(term);
+        n += !c.hidden;
+      }
+      g.hidden = !n;
+      total += n;
+      const link = document.querySelector(`.jump .g-${g.id}`);
+      link.hidden = !n;
+      link.querySelector("b").textContent = n;
     }
-    empty.hidden = n > 0;
-    empty.textContent = term ? "No target matches this search. Clear it or choose another filter."
-      : show === "vetted" ? "No vetted result yet. A page shows one with status = \"vetted\" and its vetting.toml."
-      : "No target in this group yet.";
-    count.textContent = n === rows.length ? `${n} targets.` : `${n} of ${rows.length} targets shown.`;
-  }
-
+    empty.hidden = total > 0;
+    count.textContent = term ? `${total} star${total === 1 ? "" : "s"} found` : "";
+  };
   q.addEventListener("input", update);
-  sort.addEventListener("change", update);
-  for (const r of document.querySelectorAll('input[name="show"]')) r.addEventListener("change", update);
-  update();
+  if (q.value) update();                 // a term the browser kept on the way back
 }
 
 const zoom = document.getElementById("zoom");
 if (zoom) {
-  const img = zoom.querySelector("img");
+  const big = zoom.querySelector(".big");
   const cap = zoom.querySelector("p");
   for (const a of document.querySelectorAll("a.zoom")) {
     a.addEventListener("click", e => {
       e.preventDefault();
-      img.src = a.href;
-      img.alt = a.querySelector("img").alt;
+      const w = a.parentElement.cloneNode(true);        // with its ring, scale bar, and compass
+      const img = w.querySelector("img");
+      img.loading = "eager";
+      w.querySelector("a").replaceWith(img);
+      w.classList.toggle("plot", !!a.closest(".wide"));
+      big.replaceChildren(w);
       cap.textContent = a.dataset.caption;
       zoom.showModal();
     });
   }
   zoom.addEventListener("click", e => { if (e.target === zoom) zoom.close(); });
+  for (const a of document.querySelectorAll('a[href="#notes"]'))
+    a.addEventListener("click", () => { document.getElementById("notes").open = true; });
 }

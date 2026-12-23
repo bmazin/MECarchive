@@ -2,7 +2,7 @@ target = "HD 111069"
 night = "20220419"
 status = "reduced"
 verdict = "first look: no companion found to vet"
-summary = "HD 111069, a G5 star at 65 pc that accelerates between Hipparcos and Gaia (Brandt 2021), observed for 41 minutes behind the 113 mas occulter. The first look finds no convincing companion candidate: the compact residuals near the occulter match knots of the instrument's occulter ring, and the brightest residual farther out is an artifact at the edge of the field. No blind companion search and no contrast curve have been made."
+summary = "HD 111069, a G5 star at 65 pc that accelerates between Hipparcos and Gaia (Brandt 2021), observed for 41 minutes behind the 113 mas occulter. The first look finds no convincing companion candidate: the compact residuals near the occulter match knots of the instrument's occulter ring, and the brightest residual farther out is an artifact at the edge of the field. Companion searches with ADI and with reference stars (December 2026) found no new source."
 caveats = [
     "Only y band light reached MEC on this night; the spectral cube shows the instrument's spread of wavelength labels, not a spectrum.",
     "The products of run r1 use this observing run's plate scale (10.67 mas per pixel) and north (-38.67°), measured by the pilot on the night's two binaries if their sources are the known companions; the measurements named as the pilot's (run p1 or p4) were made at bolide's 10.4 mas per pixel and -39.40°.",

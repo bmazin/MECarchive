@@ -2,7 +2,7 @@ target = "HD 283809"
 night = "20190225"
 status = "failed"
 verdict = ""
-summary = "First look at the run's standard products: 4 observations, 282 s. No summary has been written and no companion search has been run."
+summary = "First look at the run's standard products: 4 observations, 282 s. No summary has been written. The survey of December 2026 has since searched it for companions."
 notices = [
     "This run failed: its calibration QA fails; it is kept under a recorded override. The checks that fail: Pixels the wavecal solved, of those delivering light; Pixels the products use, of those delivering light. Its products are shown for diagnosis, not for science.",
     "The wavelength calibration of these observations comes from laser data in another readout state: use band integrated products only, not spectral cubes or SDI (20190225-01_1, 20190225-01_2, 20190225-01_3, 20190225-01_4).",

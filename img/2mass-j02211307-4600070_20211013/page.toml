@@ -2,7 +2,7 @@ target = "2MASS J02211307+4600070"
 night = "20211013"
 status = "reduced"
 verdict = ""
-summary = "BD+45 598, a young star with an edge-on debris disk, the observer's own target. Three dithers behind the 113 mas occulter with the satellite spots on (about 3,700 s in settled dwells), y band only (the CHARIS pickoff was a 1.12 um long pass). Seeing was good, about 0.6 arcsec. The field turned 32 deg within the recorded data. No disk or companion search has been run."
+summary = "BD+45 598, a young star with an edge-on debris disk, the observer's own target. Three dithers behind the 113 mas occulter with the satellite spots on (about 3,700 s in settled dwells), y band only (the CHARIS pickoff was a 1.12 um long pass). Seeing was good, about 0.6 arcsec. The field turned 32 deg within the recorded data. No disk search has been run. Companion searches with ADI and with reference stars (December 2026) found no new source."
 caveats = [
     "Only the y band reached MEC; spectral bins past 1.12 um hold y light spread by the detector's resolving power.",
     "North is borrowed from the 2021-07 observing run (-37.3 deg, provisional), handedness is untested, and the plate scale is the 2020 value (10.4 mas/px).",
